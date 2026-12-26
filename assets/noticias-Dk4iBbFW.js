@@ -1,0 +1,1 @@
+import{r as e}from"./contenido-J9peAXwf.js";var t=e.noticias,n=e=>new Date(`${e}T12:00:00`).toLocaleDateString(`es`,{day:`numeric`,month:`long`,year:`numeric`}),r=e=>new Date(`${e}T12:00:00`).toLocaleDateString(`es`,{day:`numeric`,month:`long`});export{r as n,n as r,t};

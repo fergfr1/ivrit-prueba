@@ -1,0 +1,15 @@
+{
+  "name": "Ivrit Lab",
+  "short_name": "Ivrit Lab",
+  "description": "Aprende hebreo moderno, explicado en español.",
+  "lang": "es",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#FFF6E2",
+  "theme_color": "#FFF6E2",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,2991 @@
+{
+ "motor": "elevenlabs",
+ "modelo": "eleven_v4",
+ "provisional": false,
+ "generado": "2026-12-23T02:29:37.503Z",
+ "voces": [
+  "EXAVITQu4vr4xnSDxMaL",
+  "JBFqnCBsd6RMkjVDRZzb"
+ ],
+ "archivos": {
+  "אַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cdc1e49bb1796f17.mp3"
+  },
+  "אָלֶף": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/028bc291207edff9.mp3"
+  },
+  "אֲנִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1e9d783c7bc8800a.mp3"
+  },
+  "בֵּית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a0e444ffb892bd14.mp3"
+  },
+  "בַּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4047e77afa09e2f0.mp3"
+  },
+  "בַּיִת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6c5f1dd566007292.mp3"
+  },
+  "גִּימֶל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/efd92c22865b8393.mp3"
+  },
+  "גַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7f33dad2036c0fa5.mp3"
+  },
+  "גַּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6ef4376db03504ba.mp3"
+  },
+  "דָּלֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a7f7c30788b90771.mp3"
+  },
+  "דַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2e1d8f4ebfd47bbd.mp3"
+  },
+  "הֵא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e55751acccd9c572.mp3"
+  },
+  "דָּבָר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4d9f262a024bf9ac.mp3"
+  },
+  "הַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9009bf29cc0899c8.mp3"
+  },
+  "הוּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cc08b6df9b127325.mp3"
+  },
+  "וָו": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/068c2ca07f6ff626.mp3"
+  },
+  "וַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/53fcb893da1ff5aa.mp3"
+  },
+  "עַכְשָׁיו": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/596086d281ef596b.mp3"
+  },
+  "זַיִן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f7a34e126dc82d42.mp3"
+  },
+  "זַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c3a8d77142a99b1c.mp3"
+  },
+  "זֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cbc6299865c8b5b1.mp3"
+  },
+  "חֵית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/95757988210c4b63.mp3"
+  },
+  "חַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/143127235186f5b7.mp3"
+  },
+  "חָבֵר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9badc720bbccda37.mp3"
+  },
+  "טֵית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a052218f3c221337.mp3"
+  },
+  "טַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7b5798f83d4fdab5.mp3"
+  },
+  "טוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b8527f8cc2b95ecf.mp3"
+  },
+  "יוֹד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d1461f86cd359ad2.mp3"
+  },
+  "יַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/652a0e34250bc6e4.mp3"
+  },
+  "יֵשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9cfdbdac9521a61c.mp3"
+  },
+  "כַּף": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/684f70445844a2a8.mp3"
+  },
+  "כַּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5f3828d4757ad669.mp3"
+  },
+  "כֵּן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/48ba83d0b9c49a0a.mp3"
+  },
+  "כָּף סוֹפִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/73a4b59ae61d298a.mp3"
+  },
+  "אֵיךְ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2e1c391c7c5f3843.mp3"
+  },
+  "לָמֶד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4ebfa833d84a71f7.mp3"
+  },
+  "לַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bf7eeba473776581.mp3"
+  },
+  "לֹא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5669ed25fb622ec5.mp3"
+  },
+  "מֵם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/de79ea099bc9ded2.mp3"
+  },
+  "מַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b1fc6c05ed300dc2.mp3"
+  },
+  "מָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/26af1b08003cb932.mp3"
+  },
+  "שָׁלוֹם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f61f4dbd02a633d6.mp3"
+  },
+  "מֵם סוֹפִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3707ec226cb102a1.mp3"
+  },
+  "נַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c5cb771c1d9c9e8f.mp3"
+  },
+  "נוּן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fd5c5c923fe492bb.mp3"
+  },
+  "נָכוֹן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/df9d1b01c6e2b925.mp3"
+  },
+  "נוּן סוֹפִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3db9ade1270b48ad.mp3"
+  },
+  "סַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/27b00d1a2502ac50.mp3"
+  },
+  "סָמֶךְ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/dd209604b18c08c7.mp3"
+  },
+  "עַיִן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bbced47d5c3e4804.mp3"
+  },
+  "סְלִיחָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b429b0d7333dbd94.mp3"
+  },
+  "עִם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/834a69f9f1b02569.mp3"
+  },
+  "עַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2687a4e2acb2a5cb.mp3"
+  },
+  "פֵּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e9032edd599f53cc.mp3"
+  },
+  "פַּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3eb07f8eaba1a800.mp3"
+  },
+  "פַּעַם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c28010f927ee4093.mp3"
+  },
+  "פֵּא סוֹפִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/87c952aff6d62c5f.mp3"
+  },
+  "כֶּסֶף": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a5418ac69a342c12.mp3"
+  },
+  "צָדִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/43b1d59aaa86041e.mp3"
+  },
+  "צַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e3ddaeacba008c4b.mp3"
+  },
+  "צָרִיךְ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bed08dd68394868a.mp3"
+  },
+  "צָדִי סוֹפִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b1bd4773d75e6536.mp3"
+  },
+  "אֶרֶץ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/34a1bf45e37153c5.mp3"
+  },
+  "קוֹף": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f25e243d1145e543.mp3"
+  },
+  "קַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/082ac3ecbfccc494.mp3"
+  },
+  "קָטָן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/06426958fc6956ea.mp3"
+  },
+  "רֵישׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3cca1b2abc30fa6e.mp3"
+  },
+  "רַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2e04a721c0cde90c.mp3"
+  },
+  "רַק": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6094c99778b1bd70.mp3"
+  },
+  "שִׁין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1049353f8a963dd0.mp3"
+  },
+  "שַׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a3ec028a21e4623.mp3"
+  },
+  "תָּו": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/affdb6dd64ec69bf.mp3"
+  },
+  "תַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/98d48f55fc08c499.mp3"
+  },
+  "תּוֹדָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6c40ff9443e7f1a8.mp3"
+  },
+  "בַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/532f1970a8f80671.mp3"
+  },
+  "תַּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/50f500270cd69e1f.mp3"
+  },
+  "דַּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9b9682780e9ee4da.mp3"
+  },
+  "כַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/143127235186f5b7.mp3"
+  },
+  "גַּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1eb5b776c5b4b476.mp3"
+  },
+  "פַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0f2218f34f2a91ee.mp3"
+  },
+  "לֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/33688bdc0b162456.mp3"
+  },
+  "שֶׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9314e8fa904449d9.mp3"
+  },
+  "מֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1f69d65b8328b335.mp3"
+  },
+  "בֶּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/38da8abbdbdea047.mp3"
+  },
+  "בֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/86cfdecd472cdacc.mp3"
+  },
+  "תֶּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ef82a2333cb9c1ff.mp3"
+  },
+  "הֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5b00e190384f8a77.mp3"
+  },
+  "אֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/19888c9f699fd402.mp3"
+  },
+  "דֶּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c7d5bb37ab6129ea.mp3"
+  },
+  "יֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b7611e4807e4daa5.mp3"
+  },
+  "נֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e41a594abc0f7a23.mp3"
+  },
+  "גֶּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5355f8317369694f.mp3"
+  },
+  "רֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7ebafe23af785757.mp3"
+  },
+  "קֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/109ae815c2dddc63.mp3"
+  },
+  "טֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/99fe6b657cebb747.mp3"
+  },
+  "כֶּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0219dad3035e1dec.mp3"
+  },
+  "כֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/afc7d50b0a780369.mp3"
+  },
+  "חֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/afc7d50b0a780369.mp3"
+  },
+  "עֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c39fcbba1355dc3a.mp3"
+  },
+  "צֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0b3089c522fdc149.mp3"
+  },
+  "סֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/138186d1f3e1412c.mp3"
+  },
+  "פֶּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3d86bb5c884abcfd.mp3"
+  },
+  "פֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b252eb1196a7c4ba.mp3"
+  },
+  "זֶ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9270e390545095f.mp3"
+  },
+  "שִׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9e20a70b794e54ba.mp3"
+  },
+  "לִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/44a43dbd58c49172.mp3"
+  },
+  "מִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/70d971100dcbea34.mp3"
+  },
+  "בִּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5511b2a2f861fe1a.mp3"
+  },
+  "בִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a20a6e39efbcc1c.mp3"
+  },
+  "תִּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9920d67dc9a68ce5.mp3"
+  },
+  "אִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9c2b8868f1e1e94.mp3"
+  },
+  "הִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/49cbeec7922fd804.mp3"
+  },
+  "דִּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5de3ec69b47262fa.mp3"
+  },
+  "יִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5b8d2d8f0e18b5c2.mp3"
+  },
+  "נִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6048a61e1c0e77e7.mp3"
+  },
+  "גִּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cb1c496b9cde4cd7.mp3"
+  },
+  "רִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bfd1030f2639887f.mp3"
+  },
+  "קִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/818ca5e72e108002.mp3"
+  },
+  "טִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c1d2b216f0420e10.mp3"
+  },
+  "כִּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a43616e0d6f0e667.mp3"
+  },
+  "כִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5210a8d238b38fb3.mp3"
+  },
+  "חִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5210a8d238b38fb3.mp3"
+  },
+  "צִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0e6456c5a95ac6ed.mp3"
+  },
+  "עִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0591da6feedd78a1.mp3"
+  },
+  "פִּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0bf7b65d80d0f211.mp3"
+  },
+  "סִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7f311a0f6242de04.mp3"
+  },
+  "פִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/42fa6602f5b7a7a2.mp3"
+  },
+  "זִ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6736255f17c377c8.mp3"
+  },
+  "שׁוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e5aae76cd92381ce.mp3"
+  },
+  "לוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/71415800443273b6.mp3"
+  },
+  "מוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7570190530b7b20f.mp3"
+  },
+  "בּוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/203d97aec6dba81e.mp3"
+  },
+  "בוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5b462e52eaf5fa21.mp3"
+  },
+  "תּוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e819c67bc30c27b9.mp3"
+  },
+  "אוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/68e7a847b0ebd5ec.mp3"
+  },
+  "הוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/67e8cfd5e1a4f906.mp3"
+  },
+  "יוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f57d73c4691ae698.mp3"
+  },
+  "דּוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/064d15b90d9c2764.mp3"
+  },
+  "נוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c0d7fbc7bd653bdd.mp3"
+  },
+  "גּוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/52aa8c57db9a04d1.mp3"
+  },
+  "רוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/329d67ca74e8e0bb.mp3"
+  },
+  "קוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/14d7e2f71f676c15.mp3"
+  },
+  "טוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a9f6d9bc858b37b0.mp3"
+  },
+  "כּוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8ace30fccb1633b0.mp3"
+  },
+  "כוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f800be8962c1f2df.mp3"
+  },
+  "חוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f800be8962c1f2df.mp3"
+  },
+  "עוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/068bba65d1dfeb77.mp3"
+  },
+  "צוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/52a712d69d23a397.mp3"
+  },
+  "סוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1e3045ae3807ba25.mp3"
+  },
+  "פוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7dfedb3f42a11cbf.mp3"
+  },
+  "פּוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4572a5c7bb688704.mp3"
+  },
+  "זוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/aa5e3858157b3f81.mp3"
+  },
+  "שׁוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/88ada4332cbbce56.mp3"
+  },
+  "מוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b0b4e4fa92ee4048.mp3"
+  },
+  "לוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/96b3e8b120b3694a.mp3"
+  },
+  "בּוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e227e09f3e6221b.mp3"
+  },
+  "בוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c97a825d1e9df7b9.mp3"
+  },
+  "אוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2e8ac3aebee05243.mp3"
+  },
+  "תּוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/867859874c1fca62.mp3"
+  },
+  "הוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ad1008c84765316c.mp3"
+  },
+  "יוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c7210898c833d327.mp3"
+  },
+  "דּוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3ea25ee6454119d5.mp3"
+  },
+  "נוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1acd24c173c7f451.mp3"
+  },
+  "גּוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1d52f717ebcf6018.mp3"
+  },
+  "רוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/41fb59c470be7779.mp3"
+  },
+  "קוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2ef64fcef3946ceb.mp3"
+  },
+  "טוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2aa508c1e5e3d75a.mp3"
+  },
+  "כוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/56f569c717b38982.mp3"
+  },
+  "חוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/56f569c717b38982.mp3"
+  },
+  "כּוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/86e1273f27597c13.mp3"
+  },
+  "צוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9b3b498b40f43f92.mp3"
+  },
+  "עוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/98a756ef2fe5c464.mp3"
+  },
+  "פּוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7a43f2d321512aac.mp3"
+  },
+  "סוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f66849cdcd9bbb42.mp3"
+  },
+  "פוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eb5e24081bbcb34e.mp3"
+  },
+  "זוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/53d256bf1d5b8340.mp3"
+  },
+  "בָּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/39cf332253da40a1.mp3"
+  },
+  "בֵּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0481c1b524680164.mp3"
+  },
+  "בֹּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c6d200751d6df374.mp3"
+  },
+  "שַׂ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/27b00d1a2502ac50.mp3"
+  },
+  "בֻּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/47b8dcea773b21ad.mp3"
+  },
+  "שָׁם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/abe40e4200879ae8.mp3"
+  },
+  "בַּת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5c5bffa608ed0c0c.mp3"
+  },
+  "מִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7b1a849444d21a76.mp3"
+  },
+  "יוֹם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8f4dfd90627d3b2a.mp3"
+  },
+  "עוֹד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2e0e96638b9ced09.mp3"
+  },
+  "אַבָּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/20ff4846e6573708.mp3"
+  },
+  "אִמָּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0da9fa816d0ec6f2.mp3"
+  },
+  "גָּדוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bab87dac4b09f0e5.mp3"
+  },
+  "מָקוֹם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d32f401949519c67.mp3"
+  },
+  "תָּמִיד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b852eb065278a5ba.mp3"
+  },
+  "מָחָר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0fd4f28f4445576f.mp3"
+  },
+  "לָלֶכֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3e18513b87d86545.mp3"
+  },
+  "לַעֲשׂוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bf7e81bd3373fa74.mp3"
+  },
+  "אֲבָל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fab1a779ebb33cd3.mp3"
+  },
+  "תּוֹדָה רַבָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7a2125fb9caa7c63.mp3"
+  },
+  "שָׁלוֹם, אֲנִי דָּנָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/08bd6cd68bd75bac.mp3"
+  },
+  "תּוֹדָה רַבָּה!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/66ad56ba53b41a89.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/9bb00154a27a5973.mp3"
+  },
+  "בְּבַקָּשָׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3537ffe3e2730cb5.mp3"
+  },
+  "מַיִם, בְּבַקָּשָׁה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/54f25cc6b44924a3.mp3"
+  },
+  "סְלִיחָה, אַתָּה מְדַבֵּר סְפָרַדִּית?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/50cd257c21514f4d.mp3"
+  },
+  "מִצְטַעֵר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0601ab28f82d929a.mp3"
+  },
+  "מִצְטַעֶרֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/97919bd22678680a.mp3"
+  },
+  "אֲנִי מִצְטַעֵר, אֲנִי לֹא יָכוֹל לָלֶכֶת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fb41016e7963a1fa.mp3"
+  },
+  "לְהִתְרָאוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fc1b8c13e8340019.mp3"
+  },
+  "בּוֹקֶר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/498b434c144385d3.mp3"
+  },
+  "לְהִתְרָאוֹת מָחָר!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/44cb4ade55fd1541.mp3"
+  },
+  "בּוֹקֶר טוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/77202ba4d9fc829e.mp3"
+  },
+  "בּוֹקֶר טוֹב, מַייק.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bb7814442b6f578b.mp3"
+  },
+  "טוֹבָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/70fe2a216d98027c.mp3"
+  },
+  "טוֹבִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/328141a41767f8dd.mp3"
+  },
+  "טוֹבוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9e7d91fd72b3e663.mp3"
+  },
+  "זֶה טוֹב מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ecb01ec25acc7411.mp3"
+  },
+  "כֵּן, אֲנַחְנוּ יְכוֹלִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/14f6947540308ad4.mp3"
+  },
+  "אֲנִי לֹא מֵבִין.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/95ca7dc16f1745b0.mp3"
+  },
+  "גַּם אֲנִי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2edb34400b85f26f.mp3"
+  },
+  "אַתָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c6ed89970b21462d.mp3"
+  },
+  "אַתָּה כָּאן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a17987022ccd5142.mp3"
+  },
+  "אַתְּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b95f46c005c1b652.mp3"
+  },
+  "הוּא כָּאן!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9d48cb8d4b53602b.mp3"
+  },
+  "\"אַתְּ בְּסֵדֶר?\" \"כֵּן.\"": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/257263c646e818d7.mp3"
+  },
+  "הִיא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6f7c90ee5506d311.mp3"
+  },
+  "הִיא רוֹפְאָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f8fceee4c178ec60.mp3"
+  },
+  "אֲנַחְנוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5747c853218e23e2.mp3"
+  },
+  "אֵיפֹה אֲנַחְנוּ עַכְשָׁיו?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/de392fa77a9d0c1e.mp3"
+  },
+  "אַתֶּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7e5e9d5561ecde31.mp3"
+  },
+  "אַתֶּן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2af8cbce698c87d6.mp3"
+  },
+  "אַתֶּם לֹא סְפָרַדִּים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5cda7d3ae5c4510c.mp3"
+  },
+  "הֵם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5cc31881b9d2a3f7.mp3"
+  },
+  "הֵן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/78974d756ab04dfa.mp3"
+  },
+  "זֹאת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/705c8f8760fa5d6a.mp3"
+  },
+  "הֵם חֲבֵרִים טוֹבִים מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2530c2d953b473df.mp3"
+  },
+  "אֵלֶּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6c495e6f10846f97.mp3"
+  },
+  "זֶה שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/46865a1008849536.mp3"
+  },
+  "הֵם גַּם בָּאִים?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/df16a764151fa0ac.mp3"
+  },
+  "מָה הוּא עוֹשֶׂה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c9eeb062295d66ac.mp3"
+  },
+  "עִם מִי אֲנִי מְדַבֶּרֶת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9383d71390682daa.mp3"
+  },
+  "אֵיפֹה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0352f50b160b35a5.mp3"
+  },
+  "לָמָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ca6230ce572e553b.mp3"
+  },
+  "אֵיפֹה הָיִיתָ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ceb9516809dd7af5.mp3"
+  },
+  "לָמָּה לֹא?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/143dba07c3444a22.mp3"
+  },
+  "אֵיךְ אוֹמְרִים 'חָתוּל' בְּעִבְרִית?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72d556c3b8c0d638.mp3"
+  },
+  "מָתַי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4faa5a40a2a6bbe5.mp3"
+  },
+  "כַּמָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a72077d9ed4ac7e5.mp3"
+  },
+  "מָתַי יֵשׁ לְךָ זְמַן?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1382ab9b1272ceef.mp3"
+  },
+  "נְכוֹנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6288e42f15466301.mp3"
+  },
+  "כַּמָּה זֶה עוֹלֶה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7c9574215fd1e6eb.mp3"
+  },
+  "יֵשׁ לִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3778500acb19458c.mp3"
+  },
+  "זֶה שֶׁלְּךָ, נָכוֹן?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e26c76a91460da35.mp3"
+  },
+  "אֵין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b87040c270588067.mp3"
+  },
+  "יֵשׁ לִי כֶּסֶף.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3bfc6afbd2922819.mp3"
+  },
+  "אֵין לִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/324a1dc5b9ad7ef1.mp3"
+  },
+  "אֵין לִי הַרְבֵּה כֶּסֶף.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ba29ac59d99ed60b.mp3"
+  },
+  "שֶׁל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e3e49becd3c397a2.mp3"
+  },
+  "שֶׁלִּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2111b4d44af659e2.mp3"
+  },
+  "שֶׁלְּךָ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fec518c1753b2ed0.mp3"
+  },
+  "שֶׁלָּךְ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/662c8fc89fce120a.mp3"
+  },
+  "כֵּן, זֶה הַבַּיִת שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8e1fde9aa1d7a7bd.mp3"
+  },
+  "אִיתִּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b747f455eb614bbc.mp3"
+  },
+  "אִיתְּךָ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5a8f15ffe5232f76.mp3"
+  },
+  "עִם מִי אַתָּה אוֹכֵל?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/dc5b84d9683c9fd5.mp3"
+  },
+  "כָּאן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2f3962b9a793cc96.mp3"
+  },
+  "פֹּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f7b9ff4b8eddfca0.mp3"
+  },
+  "כָּאן הַכּוֹל בְּסֵדֶר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e26ea9f1a9a65d24.mp3"
+  },
+  "בְּסֵדֶר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0b92763b1e79a2fe.mp3"
+  },
+  "\"אֵיפֹה הַבַּיִת שֶׁלְּךָ?\" \"הוּא שָׁם\".": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bdc79c28a5387bf1.mp3"
+  },
+  "הִיא בְּסֵדֶר?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/da12dff57d19eb73.mp3"
+  },
+  "כָּל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/65b4942e9929dd6e.mp3"
+  },
+  "הַכּוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b96dc9959b76ec27.mp3"
+  },
+  "הַכּוֹל בְּסֵדֶר?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/86968e834e749ce7.mp3"
+  },
+  "לִהְיוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c8e0c8f7b7d4091c.mp3"
+  },
+  "הָיָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d7093251b8b43971.mp3"
+  },
+  "הָיְתָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f82f97f879c0f75c.mp3"
+  },
+  "אֶהְיֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3829cd47f1d35ad3.mp3"
+  },
+  "לִרְצוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8538d238e166db8f.mp3"
+  },
+  "אֶהְיֶה שָׁם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6b9467e27104599e.mp3"
+  },
+  "רוֹצָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e48289d994e99e9.mp3"
+  },
+  "רוֹצֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cabda21f8e2df658.mp3"
+  },
+  "יָכוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9576214c093f4f3a.mp3"
+  },
+  "אַתָּה רוֹצֶה לֶאֱכוֹל?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b6071b195adf735a.mp3"
+  },
+  "יְכוֹלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/026ea7a7686b4935.mp3"
+  },
+  "יְכוֹלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/53c0301195e101f7.mp3"
+  },
+  "צְרִיכָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d42faf02e89a50c3.mp3"
+  },
+  "אֲנַחְנוּ יְכוֹלִים לַעֲזוֹר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7a04646f2d694818.mp3"
+  },
+  "צְרִיכִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/aebc5d8007979799.mp3"
+  },
+  "אַתָּה צָרִיךְ עוֹד מַשֶּׁהוּ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a8945aa6d77715d5.mp3"
+  },
+  "לָדַעַת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/11545abc1229d93f.mp3"
+  },
+  "יוֹדֵעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/76ea1e484910fdec.mp3"
+  },
+  "יוֹדַעַת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ca472a92cadd30fa.mp3"
+  },
+  "לְהָבִין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f42b0a9ed7d7ec32.mp3"
+  },
+  "אֶת זֶה אֲנִי לֹא יוֹדֵעַ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8d85afbedfb8c9cd.mp3"
+  },
+  "מֵבִין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0f0dee6fc1bd5055.mp3"
+  },
+  "מְבִינָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/59d695a0e7f67269.mp3"
+  },
+  "יֵשׁ מַשֶּׁהוּ שֶׁאֲנִי לֹא מֵבִין.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9eabc026945c3f0b.mp3"
+  },
+  "לַחְשׁוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/57a4444b61a35f0a.mp3"
+  },
+  "חוֹשֵׁב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/17654d1d09686a8b.mp3"
+  },
+  "חוֹשֶׁבֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/60a8e9f48070d370.mp3"
+  },
+  "לֶאֱהוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2c3d4816026a306c.mp3"
+  },
+  "מָה אַתָּה חוֹשֵׁב?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b7217f0276b66ecd.mp3"
+  },
+  "אוֹהֵב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/03ebd868663e24e3.mp3"
+  },
+  "אוֹהֶבֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/069f58bf2f9711c6.mp3"
+  },
+  "הוֹלֵךְ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0c3606df8e068527.mp3"
+  },
+  "אֲנִי אוֹהֵב קָפֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72fc2caf779b0b1e.mp3"
+  },
+  "הוֹלֶכֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1086a8f9df98cb40.mp3"
+  },
+  "גַּם אֲנִי הָלַכְתִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b7670be439ea1f58.mp3"
+  },
+  "לָבוֹא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7b0c57099dffa71e.mp3"
+  },
+  "בָּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5d1ec022b73ab053.mp3"
+  },
+  "בָּאָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/95b9f532f1d82839.mp3"
+  },
+  "בּוֹא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fb6c9cc5881d8f24.mp3"
+  },
+  "עוֹשֶׂה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4b1d79b85431aa34.mp3"
+  },
+  "לָמָּה אַתָּה לֹא יָכוֹל לָבוֹא?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e2e4eda454518180.mp3"
+  },
+  "עוֹשָׂה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ff6278f5e85835b5.mp3"
+  },
+  "מָה הֵם עוֹשִׂים?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a56478dab2efb2aa.mp3"
+  },
+  "לִרְאוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/de5b90050332607b.mp3"
+  },
+  "רוֹאֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a776486df1f040a8.mp3"
+  },
+  "רוֹאָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fb8db5116953b0d0.mp3"
+  },
+  "רָאִיתִי חָבֵר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/39a89bbf3b59e582.mp3"
+  },
+  "לָתֵת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2eebe914f85034c0.mp3"
+  },
+  "נוֹתֵן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/967552182f9ddd21.mp3"
+  },
+  "נוֹתֶנֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a8fd77364169c7a5.mp3"
+  },
+  "תֵּן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/099bb9ce71da8309.mp3"
+  },
+  "אַתָּה יָכוֹל לָתֵת לִי עוֹד אוֹכֶל?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bdc3a379459e39b7.mp3"
+  },
+  "לְדַבֵּר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/091b1b3e3d4baceb.mp3"
+  },
+  "מְדַבֵּר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/979483dabe85071a.mp3"
+  },
+  "מְדַבֶּרֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1cf3bd0e84cbc788.mp3"
+  },
+  "לְהַגִּיד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b445ed4c40fee9fa.mp3"
+  },
+  "אֲנִי מְדַבֵּר קְצָת סְפָרַדִּית.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d546c51fdaa966d2.mp3"
+  },
+  "אוֹמֵר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/352c2903a0978159.mp3"
+  },
+  "אוֹמֶרֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/69b9501cff523c78.mp3"
+  },
+  "אָמַרְתִּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/61e5017be160735a.mp3"
+  },
+  "לוֹמַר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ae0d40701a9d4f5c.mp3"
+  },
+  "אֲנִי אָמַרְתִּי אֶת זֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d1cc654d97802914.mp3"
+  },
+  "לִשְׁמוֹעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/af57606b2449df53.mp3"
+  },
+  "שׁוֹמַעַת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c75f436f6986b023.mp3"
+  },
+  "שׁוֹמֵעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/168a5994a93b2b59.mp3"
+  },
+  "אַתָּה שׁוֹמֵעַ אוֹתִי?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cdc63c7e29b351df.mp3"
+  },
+  "אֲנִי צָרִיךְ לְהִתְקַשֵּׁר לְאַבָּא שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/030dcb7e9df1cb68.mp3"
+  },
+  "אִמָּא שֶׁלִּי אוֹהֶבֶת אוֹתִי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ca666c5a737e1381.mp3"
+  },
+  "יֶלֶד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d171b8163c91f163.mp3"
+  },
+  "יַלְדָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/89fa9a3328798d5a.mp3"
+  },
+  "יְלָדִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/87d643b432a7851b.mp3"
+  },
+  "חֲבֵרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d7b586b8034b1127.mp3"
+  },
+  "אֵיפֹה הַיְּלָדִים שֶׁלְּךָ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e3292bce425dfa14.mp3"
+  },
+  "חֲבֵרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b61c90b825f36bf1.mp3"
+  },
+  "דָּנִי חָבֵר שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4e60ef5e45209cc8.mp3"
+  },
+  "אִישָּׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3975f112bf4198ea.mp3"
+  },
+  "נָשִׁים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/175907df243dfd4f.mp3"
+  },
+  "אֲנָשִׁים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d8dd1ff8e4ecee26.mp3"
+  },
+  "אַתְּ אִישָּׁה יָפָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/93d9e9d0afee9556.mp3"
+  },
+  "אֶחָד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0ec20b511c437654.mp3"
+  },
+  "אֲנָשִׁים הֵם אֲנָשִׁים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eb2a593ff1887031.mp3"
+  },
+  "אַחַת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a79af2c07f310567.mp3"
+  },
+  "אַף אֶחָד לֹא יוֹדֵעַ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f887812992d7701b.mp3"
+  },
+  "שְׁתַּיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d246c9084e5bb126.mp3"
+  },
+  "שְׁנֵי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c1cc8f4addc8e911.mp3"
+  },
+  "שְׁנַיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6ac55504eb25fceb.mp3"
+  },
+  "הַיּוֹם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/32534d2927ecaae9.mp3"
+  },
+  "יֵשׁ לִי שְׁנֵי יְלָדִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/dcd23d4dd35d6c61.mp3"
+  },
+  "אֲנִי מַתְחִיל מָחָר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/912748ab7cfe2f77.mp3"
+  },
+  "הַיּוֹם זֶה הַיּוֹם שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ce9696358874a127.mp3"
+  },
+  "אֶתְמוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bea991b094f4da70.mp3"
+  },
+  "מָה קָרָה אֶתְמוֹל בַּלַּיְלָה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ca2fb85af33ad18c.mp3"
+  },
+  "עַכְשָׁיו הַכֹּל בְּסֵדֶר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72b2a4a3a5bc4e08.mp3"
+  },
+  "יָמִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3b9cdab885972f26.mp3"
+  },
+  "לַיְלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/44e33d105e7e00c3.mp3"
+  },
+  "הַיּוֹם יוֹם יָפֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72c599d4e5441ab2.mp3"
+  },
+  "לֵילוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2c659bc8665d94ab.mp3"
+  },
+  "הַלַּיְלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d98fb1eed09f5917.mp3"
+  },
+  "לַיְלָה טוֹב!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b1534ad5f2a7d92c.mp3"
+  },
+  "שָׁנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ec746d8bffb988f2.mp3"
+  },
+  "שָׁנִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ad1c95b63336fc72.mp3"
+  },
+  "שָׁנָה טוֹבָה!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e88bebfece2dd1cd.mp3"
+  },
+  "זְמַן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/dfd6ccb313cc683b.mp3"
+  },
+  "אֲנִי לֹא צָרִיךְ הַרְבֵּה זְמַן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5a855b11b8dd784f.mp3"
+  },
+  "בָּתִּים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/43174150db5394e0.mp3"
+  },
+  "בַּבַּיִת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/84a0a683194c7434.mp3"
+  },
+  "הִיא לֹא בַּבַּיִת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b2261d4b5e2d7d29.mp3"
+  },
+  "מְקוֹמוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/229b8a3f4e57c9f5.mp3"
+  },
+  "זֶה מָקוֹם יָפֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1772a74fc6a29d9e.mp3"
+  },
+  "דְּבָרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cedc6503a3dd5689.mp3"
+  },
+  "זֶה דָּבָר טוֹב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c00782e15a0ac0f5.mp3"
+  },
+  "מַשֶּׁהוּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3027b0b8ccc66c65.mp3"
+  },
+  "אֲנִי רוֹצֶה יוֹתֵר כֶּסֶף.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1df88a49d704a362.mp3"
+  },
+  "אֲנַחְנוּ יְכוֹלִים לַעֲשׂוֹת מַשֶּׁהוּ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1039b45818143b33.mp3"
+  },
+  "אוֹכֶל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b2d6136ef4817d4a.mp3"
+  },
+  "הָאוֹכֶל טוֹב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b8399bcfdfbf5ecf.mp3"
+  },
+  "מַיִם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0a4012842879ed05.mp3"
+  },
+  "הַמַּיִם לֹא קָרִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a6cdecb0deae119d.mp3"
+  },
+  "עֲבוֹדָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a3118e27454e2f0b.mp3"
+  },
+  "גְּדוֹלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/facdb9c29a3b0cf4.mp3"
+  },
+  "זוֹ הָעֲבוֹדָה שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/75b7f761500be61f.mp3"
+  },
+  "גְּדוֹלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/13db93bb9884f97a.mp3"
+  },
+  "הַבַּיִת שֶׁלָּנוּ גָּדוֹל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6cbb13198c5cb56e.mp3"
+  },
+  "קְטַנָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ce45c7400ba424d0.mp3"
+  },
+  "קְטַנִּים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1cc6a9512ce86b24.mp3"
+  },
+  "הַתִּיק הַזֶּה לֹא קָטָן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/85a9c97fe9ee1246.mp3"
+  },
+  "חָדָשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a36e7a93fded615c.mp3"
+  },
+  "חֲדָשָׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ba4c526bbce8e4b0.mp3"
+  },
+  "חֲדָשִׁים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/78bf778f79c22185.mp3"
+  },
+  "יָפֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/60770dac26d28106.mp3"
+  },
+  "זֶה בַּיִת חָדָשׁ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/08540e10bd94b7a0.mp3"
+  },
+  "יָפָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a3f5c5a255f3c4fa.mp3"
+  },
+  "יָפִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a6bbca67f2ce00cc.mp3"
+  },
+  "מְאוֹד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ac09295a2b50e62f.mp3"
+  },
+  "הִיא מְאוֹד יָפָה, לֹא?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a8257d42802cefbb.mp3"
+  },
+  "הִיא קְטַנָּה מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8d1d091c1e8d8574.mp3"
+  },
+  "הַרְבֵּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/546d74f6f2d0209f.mp3"
+  },
+  "קְצָת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6bf4c316fd219353.mp3"
+  },
+  "אֵין לוֹ הַרְבֵּה חֲבֵרִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/45ee024a23ee3816.mp3"
+  },
+  "אֲנִי לֹא יָכוֹל עוֹד!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f5fa1cc40d5dc7a3.mp3"
+  },
+  "הָיִיתִי רוֹצֶה קְצָת עֶזְרָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/665cf93c7259133a.mp3"
+  },
+  "אוֹכֵל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e99f9984c7a046f.mp3"
+  },
+  "לֶאֱכוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b4031894ca4f2b0b.mp3"
+  },
+  "אוֹכֶלֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/10a1f0a40b4862aa.mp3"
+  },
+  "אַתָּה אוֹכֵל אֲרוּחַת בּוֹקֶר בַּבַּיִת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9cfa26ea9ceab4d7.mp3"
+  },
+  "לִשְׁתּוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b0e440d17f48aaac.mp3"
+  },
+  "שׁוֹתֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9cfaf8f9a722a9e.mp3"
+  },
+  "שׁוֹתָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/97d75323006885d0.mp3"
+  },
+  "הֵם שׁוֹתִים חָלָב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a948ec9526c438dd.mp3"
+  },
+  "לַעֲבוֹד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1522dcf94f607d7b.mp3"
+  },
+  "עוֹבֵד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c59383356289cedf.mp3"
+  },
+  "עוֹבֶדֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f0582c553e395a2e.mp3"
+  },
+  "לִלְמוֹד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a21f3bf7ad19ce52.mp3"
+  },
+  "אֲנִי עוֹבֵד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/45648b74d37a6903.mp3"
+  },
+  "לוֹמֵד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8398b6bfb030be8b.mp3"
+  },
+  "לוֹמֶדֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/270a1bbbbcecd88e.mp3"
+  },
+  "אֲנִי לוֹמֵד עִבְרִית.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9d44221cb08845f0.mp3"
+  },
+  "לִקְרוֹא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e510932c8ddf7cd.mp3"
+  },
+  "קוֹרֵא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/81ab0c1d1eb8f30e.mp3"
+  },
+  "קוֹרֵאת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fa520e202f6ad195.mp3"
+  },
+  "לַעֲזוֹר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f5acdc4ece05174d.mp3"
+  },
+  "כְּבָר קָרָאתִי אֶת הַסֵּפֶר הַזֶּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3131372b68923015.mp3"
+  },
+  "עוֹזֵר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a67a3e7d55e1fe0d.mp3"
+  },
+  "עֶזְרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7313fd3808910c52.mp3"
+  },
+  "עִבְרִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/057178423aabdd5c.mp3"
+  },
+  "עָזַרְתִּי לְאִמָּא שֶׁלִּי עִם הָאוֹכֶל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6d10d68b1183355d.mp3"
+  },
+  "סְפָרַדִּית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/66a283706d8fed46.mp3"
+  },
+  "עִבְרִית הִיא כֵּיף.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ca1b77fdd7ff1b62.mp3"
+  },
+  "פְּעָמִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/009ec534a06c7d90.mp3"
+  },
+  "לִפְעָמִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9431551bb6e39f45.mp3"
+  },
+  "תָּמִיד יֵשׁ הַפַּעַם הַבָּאָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/abf75a13cfdd54fc.mp3"
+  },
+  "אֲנִי רוֹצֶה, אֲבָל אֲנִי לֹא יָכוֹל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/24a4da1049e613a7.mp3"
+  },
+  "מַיִם אוֹ קָפֶה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ad34e1384d34fdf0.mp3"
+  },
+  "אוּלַי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/14b640b396245ab4.mp3"
+  },
+  "אֲנִי רַק מִסְתַּכֵּל, תּוֹדָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9b734f16491b427.mp3"
+  },
+  "כְּבָר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6379a7d72e804194.mp3"
+  },
+  "אוּלַי הוּא יָבוֹא מָחָר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/be479e6c3599f964.mp3"
+  },
+  "אֲנִי כְּבָר לֹא יוֹדֵעַ מָה לַעֲשׂוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/05ac60811e02c109.mp3"
+  },
+  "הוּא תָּמִיד אוֹמֵר אֶת הָאֱמֶת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/db11a5b83b415b1f.mp3"
+  },
+  "לִפְנֵי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7baace3e11cda2eb.mp3"
+  },
+  "אֲנִי אוֹכֵל לִפְנֵי הָעֲבוֹדָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/47686d5a12661b45.mp3"
+  },
+  "אַחֲרֵי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1f70c41579c15d4f.mp3"
+  },
+  "שֵׁם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/63fe34733e993772.mp3"
+  },
+  "אַחֲרֵי הָעֲבוֹדָה אֲנִי בַּבַּיִת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e87f1ac3a7e22ac7.mp3"
+  },
+  "שְׁמִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/49c7d1fd88ef35f0.mp3"
+  },
+  "הַשֵּׁם שֶׁלִּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d8f5b59b429fd789.mp3"
+  },
+  "שְׁמִי לוֹרִי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8a908a147ceb29db.mp3"
+  },
+  "נָעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f3148760b76d8594.mp3"
+  },
+  "נְעִימָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fb3964af093cbe5b.mp3"
+  },
+  "נָעִים מְאוֹד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/df8e1311c7f100b6.mp3"
+  },
+  "נָעִים לְהַכִּיר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8b186d27abcf6836.mp3"
+  },
+  "לָגוּר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2d902baafd7ec169.mp3"
+  },
+  "גָּר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5baa144264866412.mp3"
+  },
+  "גָּרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f8e5d6f4b39c1527.mp3"
+  },
+  "גָּרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d748e065511989de.mp3"
+  },
+  "עִיר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0e270b2aa2ff9069.mp3"
+  },
+  "אֲנִי גָּר בָּעִיר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4ea01b6b838a0c87.mp3"
+  },
+  "עָרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c13b2f50cc692925.mp3"
+  },
+  "הָעִיר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1799f3a85cb904c2.mp3"
+  },
+  "הָאָרֶץ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/294024397b870ff0.mp3"
+  },
+  "תֵּל אָבִיב הִיא עִיר גְּדוֹלָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fd7cd4117c300ff9.mp3"
+  },
+  "אֲרָצוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72965fefb598d100.mp3"
+  },
+  "שָׂפָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bfd6a5fe3b21bb0f.mp3"
+  },
+  "יִשְׂרָאֵל הִיא אֶרֶץ קְטַנָּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/956f2b7d8be917df.mp3"
+  },
+  "שָׂפוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/08283ff04864dd34.mp3"
+  },
+  "סְפָרַדִּית הִיא שָׂפָה יָפָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c1e37adc06badb21.mp3"
+  },
+  "יִשְׂרָאֵל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/209e90bdd3cd2e69.mp3"
+  },
+  "יִשְׂרְאֵלִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/42f76b0ac0c4e304.mp3"
+  },
+  "יִשְׂרְאֵלִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c6f2e7b15b535c65.mp3"
+  },
+  "מִשְׁפָּחָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1c87c452eedb2a73.mp3"
+  },
+  "אֲנִי גָּר בְּיִשְׂרָאֵל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fd12baeb0f59c1a4.mp3"
+  },
+  "מִשְׁפָּחוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ddbdf9e006d86502.mp3"
+  },
+  "אָח": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7d75e896093b8398.mp3"
+  },
+  "הַמִּשְׁפָּחָה שֶׁלִּי גָּרָה בָּעִיר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d83a6821928661ff.mp3"
+  },
+  "אַחִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eb6348fc1da32e85.mp3"
+  },
+  "אָחִי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e17dbb54e59a58b0.mp3"
+  },
+  "זֶה אָחִי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/044cc3a40a6af417.mp3"
+  },
+  "אָחוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/49fb4458ef117b61.mp3"
+  },
+  "אֲחָיוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/89f52b5f4d4bea2d.mp3"
+  },
+  "יֵשׁ לִי שְׁנֵי אַחִים וּשְׁתֵּי אֲחָיוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/214cab41fe61526a.mp3"
+  },
+  "בֵּן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ef04d53eda182d3f.mp3"
+  },
+  "בָּנִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/77dbe37d091d3873.mp3"
+  },
+  "בֶּן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f77b6048d2dfe1c4.mp3"
+  },
+  "בָּנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1d5b54e06655a653.mp3"
+  },
+  "יֵשׁ לִי בֵּן קָטָן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a5413868c05fab78.mp3"
+  },
+  "הוֹרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fad47603c979c9ea.mp3"
+  },
+  "זֹאת הַבַּת שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/55bba59b7a53a0f7.mp3"
+  },
+  "הַהוֹרִים שֶׁלִּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/01a875b3014ece5a.mp3"
+  },
+  "אֵיפֹה הַהוֹרִים שֶׁלָּכֶם?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ab22449a0cf3cdeb.mp3"
+  },
+  "סַבָּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/166d804e6cc0c8f0.mp3"
+  },
+  "סָבְתָא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a0fda8a51a63d0c1.mp3"
+  },
+  "סַבָּא שֶׁלִּי גָּר בְּחֵיפָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3491eb3d38c00b5a.mp3"
+  },
+  "נָשׂוּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1429cddde143dc18.mp3"
+  },
+  "סָבְתָא שֶׁלִּי מְדַבֶּרֶת סְפָרַדִּית.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/47bbe814fef379d0.mp3"
+  },
+  "נְשׂוּאָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bd98ba3a6f395e1b.mp3"
+  },
+  "נְשׂוּאִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c7f4d4aa4d6f0019.mp3"
+  },
+  "אַתְּ נְשׂוּאָה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/934755706d675691.mp3"
+  },
+  "גֶּבֶר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e5410d0e3599f3b1.mp3"
+  },
+  "גְּבָרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c1cd8a4c0748db54.mp3"
+  },
+  "מִי הַגֶּבֶר הַזֶּה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/966196c0320cca95.mp3"
+  },
+  "שָׁלוֹשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a92b7c34b5280bf7.mp3"
+  },
+  "שְׁלוֹשָׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/57500f783c599a01.mp3"
+  },
+  "יֵשׁ לָהּ שְׁלוֹשָׁה אַחִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/47ad2762520a4b39.mp3"
+  },
+  "אַרְבַּע": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5daf29dac78fbfb9.mp3"
+  },
+  "אַרְבָּעָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/04831c30d80e43ff.mp3"
+  },
+  "חָמֵשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6aeb618958126621.mp3"
+  },
+  "יֵשׁ לִי שְׁלוֹשָׁה אַחִים וְאַרְבַּע אֲחָיוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/51c7bb54f56777a4.mp3"
+  },
+  "חֲמִישָּׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c0fab7aa2f4b4573.mp3"
+  },
+  "שֵׁשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a20259f8cd0463fd.mp3"
+  },
+  "הוּא מְדַבֵּר חָמֵשׁ שָׂפוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/43ca151fd48bee4b.mp3"
+  },
+  "שִׁישָּׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/531b2511e2fa5703.mp3"
+  },
+  "שֶׁבַע": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/33f14bf35911597b.mp3"
+  },
+  "שֵׁשׁ וְעוֹד אַרְבַּע שָׁוֶוה עֶשֶׂר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7eb8223a4b95b280.mp3"
+  },
+  "שִׁבְעָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/345fb90b6563b977.mp3"
+  },
+  "שְׁמוֹנֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2d85b9a238dab7e1.mp3"
+  },
+  "יֵשׁ שִׁבְעָה יָמִים בְּשָׁבוּעַ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/06fcf74be9b9c89e.mp3"
+  },
+  "שְׁמוֹנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/78cd923f47254905.mp3"
+  },
+  "הִיא בַּת שְׁמוֹנֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e0eb6d6a18512189.mp3"
+  },
+  "תֵּשַׁע": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c62b24965ca446f7.mp3"
+  },
+  "תִּשְׁעָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6310658c30146d90.mp3"
+  },
+  "הַיֶּלֶד בֶּן תֵּשַׁע.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6ccfe02ac818d4db.mp3"
+  },
+  "עֶשֶׂר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/22e2d08ea5d1b8c2.mp3"
+  },
+  "עֲשָׂרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/794061c823d97e5a.mp3"
+  },
+  "אַחַת עֶשְׂרֵה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1ee35d9061539d18.mp3"
+  },
+  "שְׁתֵּים עֶשְׂרֵה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/db901fd7e0ea34f3.mp3"
+  },
+  "עֶשְׂרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7373b15938849464.mp3"
+  },
+  "יֵשׁ לָהּ עֲשָׂרָה יְלָדִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/28a0331b9c22dfb4.mp3"
+  },
+  "עֶשְׂרִים וְאַחַת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f064b7aebbc15965.mp3"
+  },
+  "אֲנִי בֶּן עֶשְׂרִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4f05ae032f4420ad.mp3"
+  },
+  "שָׁעָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d1c1a0865f0b2ce3.mp3"
+  },
+  "שָׁעוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/07b21ca833d7a0c9.mp3"
+  },
+  "מָה הַשָּׁעָה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/80bbf7c921082004.mp3"
+  },
+  "הַשָּׁעָה שְׁמוֹנֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f4d614284c78faa9.mp3"
+  },
+  "דַּקָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/de2a4fd18c481075.mp3"
+  },
+  "דַּקּוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a5a8738ba8799c33.mp3"
+  },
+  "אֲנִי בָּא בְּעוֹד דַּקָּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/978ca490de0ee38d.mp3"
+  },
+  "שָׁבוּעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9df6a355765e88f1.mp3"
+  },
+  "שָׁבוּעוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/21fd37f71fcc44b2.mp3"
+  },
+  "סוֹף שָׁבוּעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b7fb527fc067ab4f.mp3"
+  },
+  "חוֹדֶשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5feafbc7a43fdb3f.mp3"
+  },
+  "לְהִתְרָאוֹת בַּשָּׁבוּעַ הַבָּא.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/61d9a5f9b4c383cf.mp3"
+  },
+  "חוֹדָשִׁים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ab899d3e503977ac.mp3"
+  },
+  "יֵשׁ שְׁנֵים עָשָׂר חוֹדָשִׁים בְּשָׁנָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2f7e1acf94dd069f.mp3"
+  },
+  "עֶרֶב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fd551aca6eb9e57a.mp3"
+  },
+  "עֶרֶב טוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d0b52487bbdabfdb.mp3"
+  },
+  "הָעֶרֶב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/28dd54446a6996bb.mp3"
+  },
+  "שַׁבָּת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8378319230679a39.mp3"
+  },
+  "בָּעֶרֶב אֲנִי בַּבַּיִת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1ca3a24b3f43ae11.mp3"
+  },
+  "שַׁבָּת שָׁלוֹם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f51b289422ddb646.mp3"
+  },
+  "הַיּוֹם יוֹם שַׁבָּת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e5b85bcc99de25b4.mp3"
+  },
+  "מוּקְדָּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cd52c8bb20aa9431.mp3"
+  },
+  "מְאוּחָר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/dac36f9c54230b55.mp3"
+  },
+  "זֶה מוּקְדָּם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0474eb2bad10bf65.mp3"
+  },
+  "לֶחֶם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e66ef6fae8a7e144.mp3"
+  },
+  "כְּבָר מְאוּחָר, לַיְלָה טוֹב!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/51f11befea39763e.mp3"
+  },
+  "קָפֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/64cc4a43e0ff9bba.mp3"
+  },
+  "יֵשׁ לֶחֶם בַּבַּיִת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1462b4876a31cba9.mp3"
+  },
+  "חָלָב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/49e0b939dc65be84.mp3"
+  },
+  "אֲנִי רוֹצֶה קָפֶה עִם חָלָב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/846d13f497103869.mp3"
+  },
+  "בָּשָׂר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e471e6c36728d193.mp3"
+  },
+  "אֲנִי אוֹכֵל בָּשָׂר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/597046d7a341172d.mp3"
+  },
+  "מִסְעָדָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e7361f492bbead62.mp3"
+  },
+  "מִסְעָדוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/00063a58c36f5125.mp3"
+  },
+  "חֶשְׁבּוֹן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8dd740bf0b9d4eea.mp3"
+  },
+  "הַמִּסְעָדָה הַזֹּאת טוֹבָה מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7b9ae77f8ebd9571.mp3"
+  },
+  "חֶשְׁבּוֹנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2f6a6d5c1c37204a.mp3"
+  },
+  "חֶשְׁבּוֹן, בְּבַקָּשָׁה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9018ae28073753d4.mp3"
+  },
+  "טָעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5a87d737af65e600.mp3"
+  },
+  "טְעִימָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/26356d1465bad425.mp3"
+  },
+  "טְעִימִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8e0312b7c9eaf40c.mp3"
+  },
+  "רָעֵב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/05a40e1b86a5571b.mp3"
+  },
+  "זֶה מַמָּשׁ טָעִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e5910ec081c3ef1.mp3"
+  },
+  "רְעֵבִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/19bc913c9c80e9fa.mp3"
+  },
+  "רְעֵבָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e3242c5acf731c6f.mp3"
+  },
+  "לִקְנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8c4502298bd07da1.mp3"
+  },
+  "אֲנִי רָעֵב מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/32109c68dd1ca889.mp3"
+  },
+  "קוֹנֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ac69c5e2f84ba9f2.mp3"
+  },
+  "קוֹנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/34f9b0803af9082d.mp3"
+  },
+  "קוֹנִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a62aad6dd0bc16b9.mp3"
+  },
+  "קוֹנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d223882e87bdbffe.mp3"
+  },
+  "מְחִיר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d09ebaad8b6b775f.mp3"
+  },
+  "אֲנִי רוֹצֶה לִקְנוֹת בַּיִת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9b45fcdac62ea2b7.mp3"
+  },
+  "מְחִירִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3d0c91c4acccb387.mp3"
+  },
+  "מָה הַמְּחִיר?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e5d7dfd376735da8.mp3"
+  },
+  "זוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a267f2558a3a7ee3.mp3"
+  },
+  "זוֹלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0a276c4addc1022a.mp3"
+  },
+  "זוֹלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d3e03b5a9faf9c75.mp3"
+  },
+  "יָקָר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fa688be99b5d6b5d.mp3"
+  },
+  "הַלֶּחֶם כָּאן זוֹל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9bc076f72aca41c7.mp3"
+  },
+  "יְקָרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9af7ab195acce469.mp3"
+  },
+  "יְקָרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/efd629c97a5ab8f5.mp3"
+  },
+  "שֶׁקֶל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/91ce0d56209fbe39.mp3"
+  },
+  "זֶה יָקָר מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0fa209388ece617e.mp3"
+  },
+  "שְׁקָלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0e7dbd7720ddec27.mp3"
+  },
+  "חֲנוּת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2c77e84f3f07dc02.mp3"
+  },
+  "הַקָּפֶה עוֹלֶה עֶשְׂרִים שְׁקָלִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f943d8aa398f59f7.mp3"
+  },
+  "חֲנוּיוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cfe62a204a411567.mp3"
+  },
+  "הֵם מוֹכְרִים סוּכָּר בַּחֲנוּת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/aabb5a9ea7a0fbcd.mp3"
+  },
+  "לְשַׁלֵּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8cf1808cf48c2854.mp3"
+  },
+  "מְשַׁלֵּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/32623a134c24d96e.mp3"
+  },
+  "מְשַׁלֶּמֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1e8d91192609c954.mp3"
+  },
+  "מְשַׁלְּמִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b75c5046c8880f3e.mp3"
+  },
+  "לַעֲלוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/969d97b9af3c54e2.mp3"
+  },
+  "עוֹלֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/98f36ab0ee77043f.mp3"
+  },
+  "אֲנִי צָרִיךְ לְשַׁלֵּם אֶת הַחֶשְׁבּוֹן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e75dbfdeef672dff.mp3"
+  },
+  "עוֹלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/27bfd3a58933d4dd.mp3"
+  },
+  "עוֹלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a400bd7eb6fdf522.mp3"
+  },
+  "רְחוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3db48de4156c1c52.mp3"
+  },
+  "כַּמָּה עוֹלִים הַמִּכְנָסַיִים הָאֵלֶּה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/38611c5ffda45ad8.mp3"
+  },
+  "רְחוֹבוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/086e2c86f11d5294.mp3"
+  },
+  "יָמִינָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/17c247746f3c4188.mp3"
+  },
+  "אֲנִי גָּר בִּרְחוֹב הֶרְצְל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/60a381ba00abb5e1.mp3"
+  },
+  "יָמִין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/abd4376c4fc5637f.mp3"
+  },
+  "מִיָּמִין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/073e375345a59244.mp3"
+  },
+  "שְׂמֹאלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b810f0a252e97b82.mp3"
+  },
+  "הַתַּחֲנָה כָּאן, יָמִינָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e5af8268a2a7f8d4.mp3"
+  },
+  "שְׂמֹאל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/11d8c2f3bda54d69.mp3"
+  },
+  "יָשָׁר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cd19d31b8ea4d014.mp3"
+  },
+  "פְּנֵה שְׂמֹאלָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cc62ec960eac7cc5.mp3"
+  },
+  "קָרוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5eac38b8041724a1.mp3"
+  },
+  "אַתָּה הוֹלֵךְ יָשָׁר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a4bc5d440acc5d2f.mp3"
+  },
+  "קְרוֹבָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8e28322c89811717.mp3"
+  },
+  "קְרוֹבִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b91e210bb62ab2c4.mp3"
+  },
+  "רָחוֹק": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6791a9a7f9b9dd7c.mp3"
+  },
+  "הַתַּחֲנָה קְרוֹבָה מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bdd8bc4080077eaf.mp3"
+  },
+  "רְחוֹקָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8b5602cc163ed102.mp3"
+  },
+  "אוֹטוֹבּוּס": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/781189901cb62beb.mp3"
+  },
+  "הַתַּחֲנָה רְחוֹקָה מִכָּאן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1dd7804990ac9683.mp3"
+  },
+  "תַּחֲנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/828026d08ec1d5f2.mp3"
+  },
+  "הָאוֹטוֹבּוּס מַגִּיעַ בְּעוֹד חָמֵשׁ דַּקּוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/39774ae8f90133f3.mp3"
+  },
+  "תַּחֲנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ac84bb603e05bed2.mp3"
+  },
+  "תַּחֲנָה מֶרְכָּזִית": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e3570257f27b2a03.mp3"
+  },
+  "לְהַגִּיעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eca49bd786c7d3f1.mp3"
+  },
+  "אֲנִי רוֹצֶה לָרֶדֶת בַּתַּחֲנָה הַקְּרוֹבָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/972a01542f5418b6.mp3"
+  },
+  "מַגִּיעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/54dfdf5a3ec73870.mp3"
+  },
+  "מַגִּיעָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d679ec27f6c9fa4f.mp3"
+  },
+  "מַגִּיעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/685428fbea3a1154.mp3"
+  },
+  "אֵיךְ מַגִּיעִים לַתַּחֲנָה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7538dc3820117d96.mp3"
+  },
+  "חֶדֶר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a24b92a53643b209.mp3"
+  },
+  "חֲדָרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ac1b8b734fc4f1f2.mp3"
+  },
+  "יֵשׁ לְךָ חֶדֶר פָּנוּי?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f7d5cbf3d9a5fcff.mp3"
+  },
+  "דֶּלֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1d27c684963e86a5.mp3"
+  },
+  "דְּלָתוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/95335c9103f4112f.mp3"
+  },
+  "סְגוֹר אֶת הַדֶּלֶת!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/76430109d05a8dd7.mp3"
+  },
+  "חַלּוֹן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/793c048082d964ec.mp3"
+  },
+  "חַלּוֹנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f949a3b8433c7882.mp3"
+  },
+  "מִטְבָּח": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9cf07129dfd46bc.mp3"
+  },
+  "אַתָּה יָכוֹל לִפְתּוֹחַ אֶת הַחַלּוֹן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7471535469deaea8.mp3"
+  },
+  "שׁוּלְחָן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0b676788ffbb3cb1.mp3"
+  },
+  "אִמָּא בַּמִּטְבָּח.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b22cccc442deb389.mp3"
+  },
+  "שׁוּלְחָנוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5b643aa63bce72ee.mp3"
+  },
+  "יֵשׁ שׁוּלְחָן בַּמִּטְבָּח.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3e69b86143be217c.mp3"
+  },
+  "כִּיסֵּא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/01a25bc8dd971c22.mp3"
+  },
+  "כִּיסְאוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/219cebab96419e10.mp3"
+  },
+  "אֵין כִּיסֵּא בַּחֶדֶר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/24555d5f862bc1b5.mp3"
+  },
+  "מִיטָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bd2b3410c0b156e8.mp3"
+  },
+  "מִיטּוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/31efc2e1e3aeeea0.mp3"
+  },
+  "יֵשׁ חָתוּל עַל הַמִּיטָּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/df56e005dd0cfbec.mp3"
+  },
+  "דִּירָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b1339d1353e98543.mp3"
+  },
+  "דִּירוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/610b2f3e8c7a7c15.mp3"
+  },
+  "בְּגָדִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3460a191a7336e5d.mp3"
+  },
+  "יֵשׁ לִי דִּירָה קְטַנָּה בְּתֵל אָבִיב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2c4eec8425a93684.mp3"
+  },
+  "בֶּגֶד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ba5d8cdd39fc4964.mp3"
+  },
+  "חוּלְצָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a744f6cbcd9289d8.mp3"
+  },
+  "אֲנִי קוֹנֶה בְּגָדִים חֲדָשִׁים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f2b6a3b646aef6c8.mp3"
+  },
+  "חוּלְצוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/52064c83c6dee35e.mp3"
+  },
+  "יֵשׁ לוֹ חוּלְצָה שְׁחוֹרָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bfeb2bcef46f2179.mp3"
+  },
+  "מִכְנָסַיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c17ba450a4eabbf1.mp3"
+  },
+  "נַעֲלַיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1480e488a2a62152.mp3"
+  },
+  "הַמִּכְנָסַיִים הָאֵלֶּה גְּדוֹלִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1639338d977c5c20.mp3"
+  },
+  "נַעַל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/caa86ecb0ea04209.mp3"
+  },
+  "שֶׁל מִי הַנַּעֲלַיִים הָאֵלּוּ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4f6fbf7507cea366.mp3"
+  },
+  "לָבָן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2e2691a58a0f3f24.mp3"
+  },
+  "לְבָנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3affc6e48715388e.mp3"
+  },
+  "לְבָנִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/12364a770815f9e9.mp3"
+  },
+  "שָׁחוֹר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/25209046bc0e13a6.mp3"
+  },
+  "כּוֹס יַיִן לָבָן, בְּבַקָּשָׁה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e324cffa9e90937.mp3"
+  },
+  "שְׁחוֹרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/443919ef1938af2b.mp3"
+  },
+  "שְׁחוֹרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bb6815034f02e7d4.mp3"
+  },
+  "שְׁחוֹרוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d76368ff07a7ca0e.mp3"
+  },
+  "הַכֶּלֶב שָׁחוֹר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ae8a517a434c63f0.mp3"
+  },
+  "אָדוֹם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eb4664bb8d884347.mp3"
+  },
+  "אֲדוּמָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f87672dfb576dfc7.mp3"
+  },
+  "אֲדוּמִּים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a53b4bf29b8a359.mp3"
+  },
+  "הַתַּפּוּחַ לֹא אָדוֹם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1345dfba63adf448.mp3"
+  },
+  "כָּחוֹל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3f7952d64ac3f403.mp3"
+  },
+  "כְּחוּלִּים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/51501ef708101aeb.mp3"
+  },
+  "כְּחוּלָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9fe054eba28a6a3c.mp3"
+  },
+  "כְּחוּלּוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a21d2f523ab78d21.mp3"
+  },
+  "הָרֶכֶב כָּחוֹל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f39bb860f57e817c.mp3"
+  },
+  "לוֹבֵשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/90534f9512246855.mp3"
+  },
+  "לִלְבּוֹשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fc0848e057abe8eb.mp3"
+  },
+  "לוֹבֶשֶׁת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1c8f72e475e43276.mp3"
+  },
+  "רֹאשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3b14f834931b00bd.mp3"
+  },
+  "הוּא תָּמִיד לוֹבֵשׁ חוּלְצוֹת כְּחוּלּוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b16287dcf4630b09.mp3"
+  },
+  "רָאשִׁים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/571a45b481d180df.mp3"
+  },
+  "כּוֹאֵב לִי הָרֹאשׁ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e4988bebb6daf840.mp3"
+  },
+  "יָד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/76eef593b324eb07.mp3"
+  },
+  "יָדַיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4638b8985ba14234.mp3"
+  },
+  "רֶגֶל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6a612119813873ac.mp3"
+  },
+  "הַיָּד שֶׁלִּי כּוֹאֶבֶת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f3a95d1d5710ad9b.mp3"
+  },
+  "בָּרֶגֶל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3871e57a14dfd971.mp3"
+  },
+  "רַגְלַיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/05b7ae4a2d5e9a72.mp3"
+  },
+  "כּוֹאֵב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/36a5fd52320bf261.mp3"
+  },
+  "כּוֹאֶבֶת לִי הָרֶגֶל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a1827c3879120499.mp3"
+  },
+  "כּוֹאֶבֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a9b6a9d04cc6362.mp3"
+  },
+  "כּוֹאֲבִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5564545f9db3a563.mp3"
+  },
+  "כּוֹאֲבוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/44c10d212d81bdc6.mp3"
+  },
+  "כְּאֵב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7363917541a54863.mp3"
+  },
+  "חוֹלֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2a868a8f7fb3966d.mp3"
+  },
+  "הַשֵּׁן כּוֹאֶבֶת לִי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/30049ab4a097e18c.mp3"
+  },
+  "חוֹלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/271ea9f705bb6c71.mp3"
+  },
+  "חוֹלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fe1549810a65d876.mp3"
+  },
+  "בֵּית חוֹלִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8f182226e606d2ec.mp3"
+  },
+  "תּוֹם חוֹלֶה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/81a605b0e3588590.mp3"
+  },
+  "עָיֵיף": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4c856b89ecb25baa.mp3"
+  },
+  "עֲיֵיפָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3acbb8cbed024d1d.mp3"
+  },
+  "עֲיֵיפִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9cbbba629bfda21e.mp3"
+  },
+  "אֲנִי עָיֵיף מְאוֹד הַיּוֹם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2697e452b232b785.mp3"
+  },
+  "רוֹפֵא": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c10cdba1fc703381.mp3"
+  },
+  "רוֹפְאָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ce379965cc8bd344.mp3"
+  },
+  "רוֹפְאִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/19e51937dda44244.mp3"
+  },
+  "טוֹם הוּא רוֹפֵא.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f163b4ee38f16199.mp3"
+  },
+  "לְהַרְגִּישׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/84725fbcf3ea8985.mp3"
+  },
+  "מַרְגִּישׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6b5c0d7a653f7eb6.mp3"
+  },
+  "מַרְגִּישָׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2158313517abb7b6.mp3"
+  },
+  "מַרְגִּישִׁים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b7bc99fe5a4f3dc3.mp3"
+  },
+  "מִשְׂרָד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9bc9bbcc0dcc889e.mp3"
+  },
+  "\"אֵיךְ אַתָּה מַרְגִּישׁ?\" \"לֹא מַשֶּׁהוּ.\"": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e41a2960d31d39d6.mp3"
+  },
+  "מִשְׂרָדִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0d94b08a596ec2a9.mp3"
+  },
+  "אַבָּא שֶׁלִּי עוֹבֵד בְּמִשְׂרָד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/350e970e05e4919c.mp3"
+  },
+  "סֵפֶר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b5be4ce17f617f1c.mp3"
+  },
+  "סְפָרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d39b33857bf8db55.mp3"
+  },
+  "טוֹם קוֹרֵא סֵפֶר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/83e0e2a3c8a7c7dc.mp3"
+  },
+  "שִׁיעוּר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5e0d5a29f3d75403.mp3"
+  },
+  "שִׁיעוּרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a45fa8239ac253f.mp3"
+  },
+  "שִׁיעוּרֵי בַּיִת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/863b1841d137c7ec.mp3"
+  },
+  "מַחְשֵׁב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/feed718721566147.mp3"
+  },
+  "הַשִּׁיעוּר מַתְחִיל בְּשָׁעָה תֵּשַׁע.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b7fc0ace997de836.mp3"
+  },
+  "מַחְשֵׁבִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a9195fb7e8247ff.mp3"
+  },
+  "אֲנִי צָרִיךְ מַחְשֵׁב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6009e0b19b704ff1.mp3"
+  },
+  "לִכְתּוֹב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e0e15218849a55f3.mp3"
+  },
+  "כּוֹתֵב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/051047a12b1bcc17.mp3"
+  },
+  "כּוֹתֶבֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6c43ac4cbbc0d5f4.mp3"
+  },
+  "כּוֹתְבִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4ca0121aeef385ff.mp3"
+  },
+  "מִילָּה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6fe8dec4dbdf717d.mp3"
+  },
+  "הוּא יָכוֹל לִכְתּוֹב עִם שְׁתֵּי הַיָּדַיִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3920758e222bc8b2.mp3"
+  },
+  "מִילִּים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c333bec20c1085ad.mp3"
+  },
+  "שְׁאֵלָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/abde7c7cc13dcc19.mp3"
+  },
+  "הַמִּילָּה \"שָׁלוֹם\" יָפָה בְּכָל שָׂפָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e6543ac38b226f06.mp3"
+  },
+  "שְׁאֵלוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/447ba06859197634.mp3"
+  },
+  "מוֹרֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/30925940c002b0c0.mp3"
+  },
+  "מוֹרָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bc24027c0ddb912e.mp3"
+  },
+  "אֲנִי לֹא מֵבִין אֶת הַשְּׁאֵלָה שֶׁלְּךָ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8fec5276d3bbed1e.mp3"
+  },
+  "מוֹרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/45a9196adbb90c69.mp3"
+  },
+  "תַּלְמִיד": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a4305b26855466ea.mp3"
+  },
+  "הַמּוֹרֶה מְדַבֵּר עִבְרִית וּסְפָרַדִּית.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5d0f9f97082c4404.mp3"
+  },
+  "תַּלְמִידָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/952656ce174db7b5.mp3"
+  },
+  "תַּלְמִידִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/63278987eb04e0a4.mp3"
+  },
+  "לְטַיֵּיל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0f5d22d30f0cb1b6.mp3"
+  },
+  "אֲנִי תַּלְמִיד חָדָשׁ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2baaca0a0f67d2f4.mp3"
+  },
+  "מְטַיֵּיל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b86cc5523764b513.mp3"
+  },
+  "מְטַיֶּילֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e93f0e5d8e425186.mp3"
+  },
+  "טִיּוּל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9414089e2de7f8e4.mp3"
+  },
+  "אֲנִי אוֹהֵב לְטַיֵּיל בָּעִיר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/47a6dda276a7fc1c.mp3"
+  },
+  "לִנְסוֹעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/deaa414dee94ad5a.mp3"
+  },
+  "נוֹסֵעַ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5fa921369932f184.mp3"
+  },
+  "נוֹסַעַת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/02a69fffca9a950f.mp3"
+  },
+  "נוֹסְעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d9d92a4037a7c5fd.mp3"
+  },
+  "סֶרֶט": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/979755bcdccb3c5c.mp3"
+  },
+  "אֲנִי רוֹצֶה לִנְסוֹעַ לְחוּ\"ל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8ec18aab11fea7e4.mp3"
+  },
+  "סְרָטִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e4a7250a7c14717a.mp3"
+  },
+  "הַסֶּרֶט מַתְחִיל בְּעֶשֶׂר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4f581758b11ba629.mp3"
+  },
+  "מוּזִיקָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b0c8fa20ecdeecd0.mp3"
+  },
+  "יָם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ebd1b71e213eb25d.mp3"
+  },
+  "אֲנִי אוֹהֵב לְהַקְשִׁיב לְמוּזִיקָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/416d9e1f790568b8.mp3"
+  },
+  "לַיָּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/492873c68a3d7180.mp3"
+  },
+  "חוֹפֶשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9d2dd148aab876a0.mp3"
+  },
+  "יֵשׁ דָּגִים בַּיָּם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0d658eb93ca51f32.mp3"
+  },
+  "חוּפְשָׁה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8b9e997d826224ab.mp3"
+  },
+  "בַּחוֹפֶשׁ אֲנַחְנוּ נוֹסְעִים לַיָּם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/16bd80feac7e3471.mp3"
+  },
+  "מְעַנְיֵין": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4dd938d1053fb50d.mp3"
+  },
+  "מְעַנְיֶינֶת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9c202ff03c00c75.mp3"
+  },
+  "הַסֶּרֶט הַזֶּה מְעַנְיֵין מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/55f66084d50cb0bb.mp3"
+  },
+  "כֵּיף": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0496631020c96a90.mp3"
+  },
+  "הַשֵּׁם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/20c9c822940c8244.mp3"
+  },
+  "שָׁלוֹם! אֲנִי דָּנָה. מָה הַשֵּׁם שֶׁלְּךָ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/21cafcab7417fc57.mp3"
+  },
+  "הַשֵּׁם שֶׁלִּי קַרְלוֹס. נָעִים מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/55cb50c79467297a.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/0d5f4312787ccd4e.mp3"
+  },
+  "נָעִים מְאוֹד. מֵאֵיפֹה אַתָּה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a4962bdcbc2f518.mp3"
+  },
+  "אֲנִי מִמֶּקְסִיקוֹ. וְאַתְּ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c309aa2372462015.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/2cea7a167e733ecc.mp3"
+  },
+  "תֵּל אָבִיב עִיר יָפָה!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b3249bf06182514e.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/2ca9fdb5c9a26ca4.mp3"
+  },
+  "אֲנִי מִיִּשְׂרָאֵל. אֲנִי גָּרָה בְּתֵל אָבִיב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d51d7ebaa5b001f1.mp3"
+  },
+  "מִי זֶה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/aae8391de60b6808.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/b5b90dae0c99d574.mp3"
+  },
+  "זֹאת הַמִּשְׁפָּחָה שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fae385a559fa899a.mp3"
+  },
+  "זֶה אָחִי, וְזֹאת הָאִישָּׁה שֶׁלּוֹ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/742a9e71bed155af.mp3"
+  },
+  "יֵשׁ לָהֶם יְלָדִים?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4bc25001094eb88d.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/af5f78a19158ffb8.mp3"
+  },
+  "לֹא. אֲנִי גָּר עִם הַהוֹרִים שֶׁלִּי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1484edf7d1232cdb.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/e3e35b5b34b9f5f5.mp3"
+  },
+  "כֵּן, בֵּן וּבַת. וְאַתָּה? אַתָּה נָשׂוּי?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/569fe0b63b78d192.mp3"
+  },
+  "שְׁלוֹשָׁה אַחִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fb0117f846da9ae0.mp3"
+  },
+  "שָׁלוֹשׁ אֲחָיוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/13bebeea9fa7325e.mp3"
+  },
+  "אֲנִי בַּת עֶשְׂרִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/57d9a1125a543ef0.mp3"
+  },
+  "כַּמָּה אַחִים יֵשׁ לָךְ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/93fe764022b92b0c.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/9e1ee5bc73986aad.mp3"
+  },
+  "יֵשׁ לִי שְׁנֵי אַחִים וְאָחוֹת אַחַת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f9406e2770d722db.mp3"
+  },
+  "בַּת כַּמָּה אַתְּ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/526a856fd16afaaf.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/dd0d9fdf1aa3b110.mp3"
+  },
+  "אֲנִי בַּת עֶשְׂרִים וְשָׁלוֹשׁ. וְאַתָּה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b5270d59bc8d335d.mp3"
+  },
+  "אֲנִי בֶּן תְּשַׁע עֶשְׂרֵה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1aa0b88c95ce458a.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/14936cf357c4951c.mp3"
+  },
+  "בְּשַׁבָּת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/17aafc5d9bc999f1.mp3"
+  },
+  "בְּשָׁעָה שְׁמוֹנֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fa1b8b229c1010dc.mp3"
+  },
+  "בָּעֶרֶב": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f8c9b4f7ed75dad7.mp3"
+  },
+  "סְלִיחָה, מָה הַשָּׁעָה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4473ac76f587ce35.mp3"
+  },
+  "הַשָּׁעָה שֶׁבַע וָחֵצִי.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6b5489a834e21c0b.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/1a666553b5b63cc6.mp3"
+  },
+  "אוֹי, מְאוּחָר! יֵשׁ לִי עֲבוֹדָה בִּשְׁמוֹנֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2acf1a1d3e527ec4.mp3"
+  },
+  "זֶה לֹא מְאוּחָר. יֵשׁ לָךְ עוֹד חֲצִי שָׁעָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d3e7b84c10c34468.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/06557e1be18850e1.mp3"
+  },
+  "אַתָּה עוֹבֵד בְּשַׁבָּת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c87c2d3004646919.mp3"
+  },
+  "קָפֶה טָעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ed66498961b6c7c9.mp3"
+  },
+  "לֹא, בְּשַׁבָּת אֲנִי בַּבַּיִת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/81b89f1a6cfad8a9.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/5dd22e564202ae65.mp3"
+  },
+  "הַקָּפֶה הַטָּעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c86c4b7b75f26f1e.mp3"
+  },
+  "הַקָּפֶה טָעִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9a16eeda4b33ecf9.mp3"
+  },
+  "עֶרֶב טוֹב! מָה אַתֶּם רוֹצִים?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8030c74e92fd8500.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/78af1d2b23c4c510.mp3"
+  },
+  "אֲנִי רְעֵבָה מְאוֹד. יֵשׁ בָּשָׂר?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eb755a065f2e6cbf.mp3"
+  },
+  "כֵּן, יֵשׁ בָּשָׂר טוֹב, עִם לֶחֶם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8005724245b4f892.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/6ec38cb8de3216db.mp3"
+  },
+  "וַאֲנִי רוֹצֶה קָפֶה עִם חָלָב, בְּבַקָּשָׁה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/5f69287127d8502c.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/4f29303026d63556.mp3"
+  },
+  "הַבָּשָׂר טָעִים מְאוֹד!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3a08c248aa814f65.mp3"
+  },
+  "חֶשְׁבּוֹן, בְּבַקָּשָׁה!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/cea6cd0969003f79.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/68ac7578272527ba.mp3"
+  },
+  "אֲנִי קוֹנָה לֶחֶם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f1a6e4478fdeb479.mp3"
+  },
+  "הֵם מְשַׁלְּמִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/00fea43275280f79.mp3"
+  },
+  "עֶשְׂרִים שְׁקָלִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/696d766445977cee.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/427509f258ba4940.mp3"
+  },
+  "סְלִיחָה, כַּמָּה עוֹלֶה הַקָּפֶה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2ff947cd7dc45098.mp3"
+  },
+  "כֵּן, זֶה עוֹלֶה עֶשֶׂר שְׁקָלִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e70efe494466a8e8.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/f447ce46c71251b6.mp3"
+  },
+  "זֶה יָקָר! יֵשׁ קָפֶה זוֹל?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/05476fe7c7c6ebf5.mp3"
+  },
+  "טוֹב, אֲנִי קוֹנָה שְׁנַיִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/05a4e024a58c87d7.mp3"
+  },
+  "בְּבַקָּשָׁה. זֶה עֶשְׂרִים שְׁקָלִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/7c7210077bd6f54a.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/92de214c9c74b05a.mp3"
+  },
+  "לַתַּחֲנָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fb22dfc48e51e6de.mp3"
+  },
+  "רָחוֹק מִכָּאן": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b47ff03228884d5e.mp3"
+  },
+  "אֲנִי מִמֶּקְסִיקוֹ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d289188c2256ed56.mp3"
+  },
+  "סְלִיחָה, אֵיךְ מַגִּיעִים לַתַּחֲנָה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/88d766575dd56842.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/99fa49879060b533.mp3"
+  },
+  "וְאֵין אוֹטוֹבּוּס?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a1785014741ccfee.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/19f00e23da520a40.mp3"
+  },
+  "זֶה לֹא רָחוֹק. אַתָּה הוֹלֵךְ יָשָׁר, וְאַחֲרֵי הַחֲנוּת, יָמִינָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/15bb63c091c24d47.mp3"
+  },
+  "יֵשׁ, אֲבָל זֶה קָרוֹב. רַק חָמֵשׁ דַּקּוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d7d0c0e69a4ba21a.mp3"
+  },
+  "יֵשׁ לִי דִּירָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fdb7be6f6ab40e72.mp3"
+  },
+  "אֵין לוֹ חֶדֶר": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3f13989317823183.mp3"
+  },
+  "יֵשׁ שׁוּלְחָן בַּמִּטְבָּח": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/408c802a235e1131.mp3"
+  },
+  "יֵשׁ לְךָ דִּירָה חֲדָשָׁה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2abc3b1858c14e11.mp3"
+  },
+  "וְיֵשׁ שׁוּלְחָן וְכִיסְאוֹת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1a89c39ec0e13fdd.mp3"
+  },
+  "כֵּן! יֵשׁ בָּהּ שְׁלוֹשָׁה חֲדָרִים וּמִטְבָּח גָּדוֹל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/71289c0954453d14.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/3ee3256dd438d66b.mp3"
+  },
+  "אֵין מִיטָּה? אֵיפֹה אַתָּה יָשֵׁן?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f6929f3fec5be825.mp3"
+  },
+  "יֵשׁ שׁוּלְחָן, אֲבָל אֵין כִּיסְאוֹת. גַּם אֵין לִי מִיטָּה!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72c1d0b56f3d530d.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/3c8643af5e7468ae.mp3"
+  },
+  "עַל הַשּׁוּלְחָן!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/24b0bcd02109d429.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/60c93bbc2b197b9c.mp3"
+  },
+  "אֲנִי קוֹנֶה חוּלְצָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/ef0e9aa9b0ad1a22.mp3"
+  },
+  "אֲנִי קוֹנֶה אֶת הַחוּלְצָה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4dfecc3408e53d59.mp3"
+  },
+  "אֲנִי יְכוֹלָה לַעֲזוֹר?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f745d09159cfbc91.mp3"
+  },
+  "הִיא לוֹבֶשֶׁת אֶת הַנַּעֲלַיִים הַשְּׁחוֹרוֹת": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/73db747050e5fb0d.mp3"
+  },
+  "כֵּן, אֲנִי רוֹצֶה לִקְנוֹת מִכְנָסַיִים וְחוּלְצָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e28fb7e094930412.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/873c00efbc639aed.mp3"
+  },
+  "יֵשׁ חוּלְצוֹת לְבָנוֹת, שְׁחוֹרוֹת וּכְחוּלּוֹת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/75b471681e87f5c2.mp3"
+  },
+  "אֲנִי רוֹצֶה אֶת הַחוּלְצָה הַכְּחוּלָּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/0a23004e8b0d343f.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/2574b120b13e068a.mp3"
+  },
+  "וּמִכְנָסַיִים? יֵשׁ מִכְנָסַיִים שְׁחוֹרִים יָפִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bb5287e4d9d9c28a.mp3"
+  },
+  "טוֹב, אֲנִי קוֹנֶה אֶת הַחוּלְצָה וְאֶת הַמִּכְנָסַיִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c528389707487052.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/9dd171d8c2e6a4ef.mp3"
+  },
+  "כּוֹאֵב לִי הָרֹאשׁ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c12719ab95a98f52.mp3"
+  },
+  "כּוֹאֶבֶת לוֹ הָרֶגֶל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a1b40331d148c8a.mp3"
+  },
+  "כּוֹאֲבוֹת לָהּ הַיָּדַיִים": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/63ce19d8a388f35e.mp3"
+  },
+  "שָׁלוֹם, אֵיךְ אַתְּ מַרְגִּישָׁה?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/692b910f443f8ffa.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/641f99558d7025af.mp3"
+  },
+  "גַּם הָרַגְלַיִים כּוֹאֲבוֹת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/42d297f1aae2a7bc.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/3162b544af39ee7e.mp3"
+  },
+  "לֹא טוֹב. כּוֹאֵב לִי הָרֹאשׁ, וַאֲנִי עֲיֵיפָה מְאוֹד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f20e75d5d82dc98c.mp3"
+  },
+  "כֵּן, קְצָת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/60bf0f0c47708c22.mp3"
+  },
+  "תּוֹדָה, דּוֹקְטוֹר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d5801038a2851361.mp3"
+  },
+  "אַתְּ חוֹלָה. אַתְּ צְרִיכָה לִהְיוֹת בַּמִּיטָּה הַיּוֹם וּמָחָר.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9f16d0d5a9a0c895.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/b37b26ab131baac1.mp3"
+  },
+  "הַסֵּפֶר שֶׁל הַמּוֹרֶה": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bb5d2441e64e482a.mp3"
+  },
+  "הַמַּחְשֵׁב שֶׁלִּי": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d2dbb84b404d4395.mp3"
+  },
+  "הַשְּׁאֵלָה שֶׁלָּהּ": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e95f0d17ce56c8dd.mp3"
+  },
+  "יֵשׁ שְׁאֵלוֹת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e6ac34c505eb3a3d.mp3"
+  },
+  "\"מַחְשֵׁב\".": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/725e2c213e16d5a6.mp3"
+  },
+  "כֵּן. מָה הַמִּילָּה הַזֹּאת?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8c05b03c1552f2f1.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/f60e7d5717e9082d.mp3"
+  },
+  "וְאֵיךְ כּוֹתְבִים \"סֵפֶר\"?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/098cc49a8d5d1d3d.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/06840567ac5d09df.mp3"
+  },
+  "סָמֶךְ, פֵּא, רֵישׁ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e27a637ea6ececd8.mp3"
+  },
+  "יָפֶה! אַתָּה תַּלְמִיד טוֹב.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4f2039b53f2d6fee.mp3"
+  },
+  "אֲנִי אוֹהֵב לְטַיֵּיל": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/907318cf7470c6d5.mp3"
+  },
+  "אֲנִי רוֹצָה לִנְסוֹעַ לַיָּם": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/b9fa279d312e14d7.mp3"
+  },
+  "אַתָּה רוֹצֶה לִרְאוֹת סֶרֶט?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/904eb01654fed012.mp3"
+  },
+  "מָה אַתָּה רוֹצֶה לַעֲשׂוֹת בַּחוֹפֶשׁ?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2ba80d9e89a4dc37.mp3"
+  },
+  "אֲנִי רוֹצֶה לִנְסוֹעַ לַיָּם. אֲנִי אוֹהֵב לְטַיֵּיל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/d72d9b584e7c857d.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/9226841b6b267850.mp3"
+  },
+  "כֵּיף! אֲנִי לֹא אוֹהֶבֶת אֶת הַיָּם. אֲנִי אוֹהֶבֶת סְרָטִים וּמוּזִיקָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1991dbb6e5bb60c9.mp3"
+  },
+  "יֵשׁ סֶרֶט מְעַנְיֵין הָעֶרֶב. אַתְּ רוֹצָה לָבוֹא?": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/44e4773106374eb5.mp3",
+   "JBFqnCBsd6RMkjVDRZzb": "JBFqnCBsd6RMkjVDRZzb/a1d887e53562c856.mp3"
+  },
+  "כֵּן, בְּשִׂמְחָה!": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/3707a5ddbffe49ac.mp3"
+  },
+  "הַקְּעָרוֹת בְּנוֹת אֶלֶף שָׁנָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f7b86128fb21d2b6.mp3"
+  },
+  "מָצְאוּ שְׁתֵּי קְעָרוֹת עַתִּיקוֹת בְּרַמְלָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/83ef2769681581ea.mp3"
+  },
+  "כָּתוּב בָּהֶן בַּעֲרָבִית: הֲגָנָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/2d6d99ff527ad8ff.mp3"
+  },
+  "הֵן הָיוּ בְּבִנְיָן עַתִּיק.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c4446bc41f4a15a6.mp3"
+  },
+  "אוּלַי הֵן שָׁמְרוּ עַל הַבַּיִת.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/02436055d6deb1e1.mp3"
+  },
+  "בְּתֵל אָבִיב יֵשׁ רַכֶּבֶת קַלָּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/8e63f0ca4d125cf8.mp3"
+  },
+  "הַקַּו הֶחָדָשׁ הוּא סָגוֹל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c8cd279d7410f702.mp3"
+  },
+  "הָרַכֶּבֶת כְּבָר נוֹסַעַת בִּיהוּד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4644e1fae2606c15.mp3"
+  },
+  "זֹאת רַק בְּדִיקָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/4a445fc2ae3f2ded.mp3"
+  },
+  "רוֹצִים לִפְתּוֹחַ אֶת הַקַּו בִּשְׁנַת אַלְפַּיִם עֶשְׂרִים וּשְׁמוֹנֶה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/67f5da732e284483.mp3"
+  },
+  "בַּחֶרְמוֹן יֵשׁ שֶׁלֶג.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/72c382f216bd6b05.mp3"
+  },
+  "הָאֲתָר סָגוּר הַיּוֹם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/f7842184b96ba40e.mp3"
+  },
+  "יֵשׁ שָׁם עֶשְׂרִים סֶנְטִימֶטֶר שֶׁלֶג.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/50326220b9f58b37.mp3"
+  },
+  "בְּיִשְׂרָאֵל יָרַד הַרְבֵּה גֶּשֶׁם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/be22a588830aeb70.mp3"
+  },
+  "הַכִּנֶּרֶת עָלְתָה סֶנְטִימֶטֶר אֶחָד.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9d9c14991d01f883.mp3"
+  },
+  "מָצְאוּ מַטְבֵּעַ עַתִּיק בְּנֵס צִיּוֹנָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/569cbfa4d47164ff.mp3"
+  },
+  "הַמַּטְבֵּעַ בֶּן יוֹתֵר מֵאַלְפַּיִם שָׁנָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/179b7e58d7ced4cb.mp3"
+  },
+  "יֵשׁ עָלָיו רֹאשׁ שֶׁל פִּיל.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/181e88fe7d912d3b.mp3"
+  },
+  "בַּצַּד הַשֵּׁנִי יֵשׁ אִישָּׁה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/54eff7351dd86382.mp3"
+  },
+  "מִתְנַדֵּב מָצָא אֶת הַמַּטְבֵּעַ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6e3f3302e1d8b8f0.mp3"
+  },
+  "הִיא בַּת עֶשְׂרִים.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/1dd11e4e210910da.mp3"
+  },
+  "תָּמָר שְׁטֵיינְבֶּרְג הִיא גּוֹלֶשֶׁת רוּחַ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/eabad665a36e562b.mp3"
+  },
+  "עַכְשָׁיו הִיא אַלּוּפַת הָעוֹלָם.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/e3839f0f2c82330f.mp3"
+  },
+  "הִיא זָכְתָה בְּזָהָב בִּבְרִיטַנְיָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/6079491f83b1b457.mp3"
+  },
+  "הִיא גַּם אַלּוּפַת אֵירוֹפָּה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/319159895804b865.mp3"
+  },
+  "בְּגַן הַחַיּוֹת בִּירוּשָׁלַיִם יֵשׁ תִּינוֹק חָדָשׁ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/9dac3c1a7e4267cc.mp3"
+  },
+  "זֶה אוֹרַנְגְאוּטָן קָטָן.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/a1ee8413c8ec2c49.mp3"
+  },
+  "לָאִמָּא קוֹרְאִים סוּגָה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/fdd09af8a3fc9bef.mp3"
+  },
+  "הִיא בַּת שְׁלוֹשׁ עֶשְׂרֵה.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/bb9335dfa5bd2fc8.mp3"
+  },
+  "זֶה הַתִּינוֹק הָרִאשׁוֹן שֶׁלָּהּ.": {
+   "EXAVITQu4vr4xnSDxMaL": "EXAVITQu4vr4xnSDxMaL/c9bfa6af6c51d178.mp3"
+  }
+ },
+ "enviados": {
+  "עַכְשָׁיו": "עַחְשָׁיו",
+  "אֵיךְ": "אֵיחְ",
+  "נָכוֹן": "נָחוֹן",
+  "סָמֶךְ": "סָמֶחְ.",
+  "צָרִיךְ": "צָרִיחְ",
+  "כַ": "חַ",
+  "כֶ": "חֶ",
+  "כִ": "חִ",
+  "כוֹ": "חוֹ",
+  "כוּ": "חוּ",
+  "שַׂ": "סַ",
+  "לָלֶכֶת": "לָלֶחֶת",
+  "לַעֲשׂוֹת": "לַעֲסוֹת",
+  "אֲנִי מִצְטַעֵר, אֲנִי לֹא יָכוֹל לָלֶכֶת.": "אֲנִי מִצְטַעֵר, אֲנִי לֹא יָחוֹל לָלֶחֶת.",
+  "כֵּן, אֲנַחְנוּ יְכוֹלִים.": "כֵּן, אֲנַחְנוּ יְחוֹלִים.",
+  "אֵיפֹה אֲנַחְנוּ עַכְשָׁיו?": "אֵיפֹה אֲנַחְנוּ עַחְשָׁיו?",
+  "מָה הוּא עוֹשֶׂה?": "מָה הוּא עוֹסֶה?",
+  "אֵיךְ אוֹמְרִים 'חָתוּל' בְּעִבְרִית?": "אֵיחְ אוֹמְרִים 'חָתוּל' בְּעִבְרִית?",
+  "מָתַי יֵשׁ לְךָ זְמַן?": "מָתַי יֵשׁ לְחָ זְמַן?",
+  "נְכוֹנָה": "נְחוֹנָה",
+  "זֶה שֶׁלְּךָ, נָכוֹן?": "זֶה שֶׁלְּחָ, נָחוֹן?",
+  "שֶׁלְּךָ": "שֶׁלְּחָ",
+  "שֶׁלָּךְ": "שֶׁלָּחְ",
+  "אִיתְּךָ": "אִיתְּחָ",
+  "עִם מִי אַתָּה אוֹכֵל?": "עִם מִי אַתָּה אוֹחֵל?",
+  "\"אֵיפֹה הַבַּיִת שֶׁלְּךָ?\" \"הוּא שָׁם\".": "\"אֵיפֹה הַבַּיִת שֶׁלְּחָ?\" \"הוּא שָׁם\".",
+  "כָּל": "כּוֹל",
+  "יָכוֹל": "יָחוֹל",
+  "אַתָּה רוֹצֶה לֶאֱכוֹל?": "אַתָּה רוֹצֶה לֶאֱחוֹל?",
+  "יְכוֹלָה": "יְחוֹלָה",
+  "יְכוֹלִים": "יְחוֹלִים",
+  "צְרִיכָה": "צְרִיחָה",
+  "אֲנַחְנוּ יְכוֹלִים לַעֲזוֹר.": "אֲנַחְנוּ יְחוֹלִים לַעֲזוֹר.",
+  "צְרִיכִים": "צְרִיחִים",
+  "אַתָּה צָרִיךְ עוֹד מַשֶּׁהוּ?": "אַתָּה צָרִיחְ עוֹד מַשֶּׁהוּ?",
+  "אֶת זֶה אֲנִי לֹא יוֹדֵעַ.": "/et/ זֶה אֲנִי לֹא יוֹדֵעַ.",
+  "הוֹלֵךְ": "הוֹלֵחְ",
+  "הוֹלֶכֶת": "הוֹלֶחֶת",
+  "גַּם אֲנִי הָלַכְתִּי.": "גַּם אֲנִי הָלַחְתִּי.",
+  "עוֹשֶׂה": "עוֹסֶה",
+  "לָמָּה אַתָּה לֹא יָכוֹל לָבוֹא?": "לָמָּה אַתָּה לֹא יָחוֹל לָבוֹא?",
+  "עוֹשָׂה": "עוֹסָה",
+  "מָה הֵם עוֹשִׂים?": "מָה הֵם עוֹסִים?",
+  "אַתָּה יָכוֹל לָתֵת לִי עוֹד אוֹכֶל?": "אַתָּה יָחוֹל לָתֵת לִי עוֹד אוֹחֶל?",
+  "אֲנִי אָמַרְתִּי אֶת זֶה.": "אֲנִי אָמַרְתִּי /et/ זֶה.",
+  "אֲנִי צָרִיךְ לְהִתְקַשֵּׁר לְאַבָּא שֶׁלִּי.": "אֲנִי צָרִיחְ לְהִתְקַשֵּׁר לְאַבָּא שֶׁלִּי.",
+  "אֵיפֹה הַיְּלָדִים שֶׁלְּךָ?": "אֵיפֹה הַיְּלָדִים שֶׁלְּחָ?",
+  "עַכְשָׁיו הַכֹּל בְּסֵדֶר.": "עַחְשָׁיו הַכֹּל בְּסֵדֶר.",
+  "אֲנִי לֹא צָרִיךְ הַרְבֵּה זְמַן.": "אֲנִי לֹא צָרִיחְ הַרְבֵּה זְמַן.",
+  "אֲנַחְנוּ יְכוֹלִים לַעֲשׂוֹת מַשֶּׁהוּ.": "אֲנַחְנוּ יְחוֹלִים לַעֲסוֹת מַשֶּׁהוּ.",
+  "אוֹכֶל": "אוֹחֶל",
+  "הָאוֹכֶל טוֹב.": "הָאוֹחֶל טוֹב.",
+  "אֲנִי לֹא יָכוֹל עוֹד!": "אֲנִי לֹא יָחוֹל עוֹד!",
+  "אוֹכֵל": "אוֹחֵל",
+  "לֶאֱכוֹל": "לֶאֱחוֹל",
+  "אוֹכֶלֶת": "אוֹחֶלֶת",
+  "אַתָּה אוֹכֵל אֲרוּחַת בּוֹקֶר בַּבַּיִת?": "אַתָּה אוֹחֵל אֲרוּחַת בּוֹקֶר בַּבַּיִת?",
+  "כְּבָר קָרָאתִי אֶת הַסֵּפֶר הַזֶּה.": "כְּבָר קָרָאתִי /et/ הַסֵּפֶר הַזֶּה.",
+  "עָזַרְתִּי לְאִמָּא שֶׁלִּי עִם הָאוֹכֶל.": "עָזַרְתִּי לְאִמָּא שֶׁלִּי עִם הָאוֹחֶל.",
+  "אֲנִי רוֹצֶה, אֲבָל אֲנִי לֹא יָכוֹל.": "אֲנִי רוֹצֶה, אֲבָל אֲנִי לֹא יָחוֹל.",
+  "אֲנִי כְּבָר לֹא יוֹדֵעַ מָה לַעֲשׂוֹת.": "אֲנִי כְּבָר לֹא יוֹדֵעַ מָה לַעֲסוֹת.",
+  "הוּא תָּמִיד אוֹמֵר אֶת הָאֱמֶת.": "הוּא תָּמִיד אוֹמֵר /et/ הָאֱמֶת.",
+  "אֲנִי אוֹכֵל לִפְנֵי הָעֲבוֹדָה.": "אֲנִי אוֹחֵל לִפְנֵי הָעֲבוֹדָה.",
+  "שָׂפָה": "סָפָה",
+  "יִשְׂרָאֵל הִיא אֶרֶץ קְטַנָּה.": "יִסְרָאֵל הִיא אֶרֶץ קְטַנָּה.",
+  "שָׂפוֹת": "סָפוֹת",
+  "סְפָרַדִּית הִיא שָׂפָה יָפָה.": "סְפָרַדִּית הִיא סָפָה יָפָה.",
+  "יִשְׂרָאֵל": "יִסְרָאֵל",
+  "יִשְׂרְאֵלִי": "יִסְרְאֵלִי",
+  "יִשְׂרְאֵלִית": "יִסְרְאֵלִית",
+  "אֲנִי גָּר בְּיִשְׂרָאֵל.": "אֲנִי גָּר בְּיִסְרָאֵל.",
+  "אֵיפֹה הַהוֹרִים שֶׁלָּכֶם?": "אֵיפֹה הַהוֹרִים שֶׁלָּחֶם?",
+  "נָשׂוּי": "נָסוּי",
+  "נְשׂוּאָה": "נְסוּאָה",
+  "נְשׂוּאִים": "נְסוּאִים",
+  "אַתְּ נְשׂוּאָה?": "אַתְּ נְסוּאָה?",
+  "הוּא מְדַבֵּר חָמֵשׁ שָׂפוֹת.": "הוּא מְדַבֵּר חָמֵשׁ סָפוֹת.",
+  "שֵׁשׁ וְעוֹד אַרְבַּע שָׁוֶוה עֶשֶׂר.": "שֵׁשׁ וְעוֹד אַרְבַּע שָׁוֶוה עֶסֶר.",
+  "עֶשֶׂר": "עֶסֶר",
+  "עֲשָׂרָה": "עֲסָרָה",
+  "אַחַת עֶשְׂרֵה": "אַחַת עֶסְרֵה",
+  "שְׁתֵּים עֶשְׂרֵה": "שְׁתֵּים עֶסְרֵה",
+  "עֶשְׂרִים": "עֶסְרִים",
+  "יֵשׁ לָהּ עֲשָׂרָה יְלָדִים.": "יֵשׁ לָהּ עֲסָרָה יְלָדִים.",
+  "עֶשְׂרִים וְאַחַת": "עֶסְרִים וְאַחַת",
+  "אֲנִי בֶּן עֶשְׂרִים.": "אֲנִי בֶּן עֶסְרִים.",
+  "יֵשׁ שְׁנֵים עָשָׂר חוֹדָשִׁים בְּשָׁנָה.": "יֵשׁ שְׁנֵים עָסָר חוֹדָשִׁים בְּשָׁנָה.",
+  "בָּשָׂר": "בָּסָר",
+  "אֲנִי אוֹכֵל בָּשָׂר.": "אֲנִי אוֹחֵל בָּסָר.",
+  "הַקָּפֶה עוֹלֶה עֶשְׂרִים שְׁקָלִים.": "הַקָּפֶה עוֹלֶה עֶסְרִים שְׁקָלִים.",
+  "הֵם מוֹכְרִים סוּכָּר בַּחֲנוּת.": "הֵם מוֹחְרִים סוּכָּר בַּחֲנוּת.",
+  "אֲנִי צָרִיךְ לְשַׁלֵּם אֶת הַחֶשְׁבּוֹן.": "אֲנִי צָרִיחְ לְשַׁלֵּם /et/ הַחֶשְׁבּוֹן.",
+  "כַּמָּה עוֹלִים הַמִּכְנָסַיִים הָאֵלֶּה?": "כַּמָּה עוֹלִים הַמִּחְנָסַיִים הָאֵלֶּה?",
+  "שְׂמֹאלָה": "סְמֹאלָה",
+  "שְׂמֹאל": "סְמֹאל",
+  "פְּנֵה שְׂמֹאלָה.": "פְּנֵה סְמֹאלָה.",
+  "אַתָּה הוֹלֵךְ יָשָׁר.": "אַתָּה הוֹלֵחְ יָשָׁר.",
+  "אֵיךְ מַגִּיעִים לַתַּחֲנָה?": "אֵיחְ מַגִּיעִים לַתַּחֲנָה?",
+  "יֵשׁ לְךָ חֶדֶר פָּנוּי?": "יֵשׁ לְחָ חֶדֶר פָּנוּי?",
+  "סְגוֹר אֶת הַדֶּלֶת!": "סְגוֹר /et/ הַדֶּלֶת!",
+  "אַתָּה יָכוֹל לִפְתּוֹחַ אֶת הַחַלּוֹן.": "אַתָּה יָחוֹל לִפְתּוֹחַ /et/ הַחַלּוֹן.",
+  "מִכְנָסַיִים": "מִחְנָסַיִים",
+  "הַמִּכְנָסַיִים הָאֵלֶּה גְּדוֹלִים.": "הַמִּחְנָסַיִים הָאֵלֶּה גְּדוֹלִים.",
+  "הָרֶכֶב כָּחוֹל.": "הָרֶחֶב כָּחוֹל.",
+  "מִשְׂרָד": "מִסְרָד",
+  "\"אֵיךְ אַתָּה מַרְגִּישׁ?\" \"לֹא מַשֶּׁהוּ.\"": "\"אֵיחְ אַתָּה מַרְגִּישׁ?\" \"לֹא מַשֶּׁהוּ.\"",
+  "מִשְׂרָדִים": "מִסְרָדִים",
+  "אַבָּא שֶׁלִּי עוֹבֵד בְּמִשְׂרָד.": "אַבָּא שֶׁלִּי עוֹבֵד בְּמִסְרָד.",
+  "אֲנִי צָרִיךְ מַחְשֵׁב.": "אֲנִי צָרִיחְ מַחְשֵׁב.",
+  "לִכְתּוֹב": "לִחְתּוֹב",
+  "הוּא יָכוֹל לִכְתּוֹב עִם שְׁתֵּי הַיָּדַיִים.": "הוּא יָחוֹל לִחְתּוֹב עִם שְׁתֵּי הַיָּדַיִים.",
+  "הַמִּילָּה \"שָׁלוֹם\" יָפָה בְּכָל שָׂפָה.": "הַמִּילָּה \"שָׁלוֹם\" יָפָה בְּחָל סָפָה.",
+  "אֲנִי לֹא מֵבִין אֶת הַשְּׁאֵלָה שֶׁלְּךָ.": "אֲנִי לֹא מֵבִין /et/ הַשְּׁאֵלָה שֶׁלְּחָ.",
+  "הַסֶּרֶט מַתְחִיל בְּעֶשֶׂר.": "הַסֶּרֶט מַתְחִיל בְּעֶסֶר.",
+  "שָׁלוֹם! אֲנִי דָּנָה. מָה הַשֵּׁם שֶׁלְּךָ?": "שָׁלוֹם! אֲנִי דָּנָה. מָה הַשֵּׁם שֶׁלְּחָ?",
+  "אֲנִי מִיִּשְׂרָאֵל. אֲנִי גָּרָה בְּתֵל אָבִיב.": "אֲנִי מִיִּסְרָאֵל. אֲנִי גָּרָה בְּתֵל אָבִיב.",
+  "כֵּן, בֵּן וּבַת. וְאַתָּה? אַתָּה נָשׂוּי?": "כֵּן, בֵּן וּבַת. וְאַתָּה? אַתָּה נָסוּי?",
+  "אֲנִי בַּת עֶשְׂרִים": "אֲנִי בַּת עֶסְרִים",
+  "כַּמָּה אַחִים יֵשׁ לָךְ?": "כַּמָּה אַחִים יֵשׁ לָחְ?",
+  "אֲנִי בַּת עֶשְׂרִים וְשָׁלוֹשׁ. וְאַתָּה?": "אֲנִי בַּת עֶסְרִים וְשָׁלוֹשׁ. וְאַתָּה?",
+  "אֲנִי בֶּן תְּשַׁע עֶשְׂרֵה.": "אֲנִי בֶּן תְּשַׁע עֶסְרֵה.",
+  "זֶה לֹא מְאוּחָר. יֵשׁ לָךְ עוֹד חֲצִי שָׁעָה.": "זֶה לֹא מְאוּחָר. יֵשׁ לָחְ עוֹד חֲצִי שָׁעָה.",
+  "אֲנִי רְעֵבָה מְאוֹד. יֵשׁ בָּשָׂר?": "אֲנִי רְעֵבָה מְאוֹד. יֵשׁ בָּסָר?",
+  "כֵּן, יֵשׁ בָּשָׂר טוֹב, עִם לֶחֶם.": "כֵּן, יֵשׁ בָּסָר טוֹב, עִם לֶחֶם.",
+  "הַבָּשָׂר טָעִים מְאוֹד!": "הַבָּסָר טָעִים מְאוֹד!",
+  "עֶשְׂרִים שְׁקָלִים.": "עֶסְרִים שְׁקָלִים.",
+  "כֵּן, זֶה עוֹלֶה עֶשֶׂר שְׁקָלִים.": "כֵּן, זֶה עוֹלֶה עֶסֶר שְׁקָלִים.",
+  "בְּבַקָּשָׁה. זֶה עֶשְׂרִים שְׁקָלִים.": "בְּבַקָּשָׁה. זֶה עֶסְרִים שְׁקָלִים.",
+  "סְלִיחָה, אֵיךְ מַגִּיעִים לַתַּחֲנָה?": "סְלִיחָה, אֵיחְ מַגִּיעִים לַתַּחֲנָה?",
+  "זֶה לֹא רָחוֹק. אַתָּה הוֹלֵךְ יָשָׁר, וְאַחֲרֵי הַחֲנוּת, יָמִינָה.": "זֶה לֹא רָחוֹק. אַתָּה הוֹלֵחְ יָשָׁר, וְאַחֲרֵי הַחֲנוּת, יָמִינָה.",
+  "יֵשׁ לְךָ דִּירָה חֲדָשָׁה?": "יֵשׁ לְחָ דִּירָה חֲדָשָׁה?",
+  "וְיֵשׁ שׁוּלְחָן וְכִיסְאוֹת?": "וְיֵשׁ שׁוּלְחָן וְחִיסְאוֹת?",
+  "אֲנִי קוֹנֶה אֶת הַחוּלְצָה": "אֲנִי קוֹנֶה /et/ הַחוּלְצָה",
+  "אֲנִי יְכוֹלָה לַעֲזוֹר?": "אֲנִי יְחוֹלָה לַעֲזוֹר?",
+  "הִיא לוֹבֶשֶׁת אֶת הַנַּעֲלַיִים הַשְּׁחוֹרוֹת": "הִיא לוֹבֶשֶׁת /et/ הַנַּעֲלַיִים הַשְּׁחוֹרוֹת",
+  "כֵּן, אֲנִי רוֹצֶה לִקְנוֹת מִכְנָסַיִים וְחוּלְצָה.": "כֵּן, אֲנִי רוֹצֶה לִקְנוֹת מִחְנָסַיִים וְחוּלְצָה.",
+  "יֵשׁ חוּלְצוֹת לְבָנוֹת, שְׁחוֹרוֹת וּכְחוּלּוֹת.": "יֵשׁ חוּלְצוֹת לְבָנוֹת, שְׁחוֹרוֹת וּחְחוּלּוֹת.",
+  "אֲנִי רוֹצֶה אֶת הַחוּלְצָה הַכְּחוּלָּה.": "אֲנִי רוֹצֶה /et/ הַחוּלְצָה הַכְּחוּלָּה.",
+  "וּמִכְנָסַיִים? יֵשׁ מִכְנָסַיִים שְׁחוֹרִים יָפִים.": "וּמִחְנָסַיִים? יֵשׁ מִחְנָסַיִים שְׁחוֹרִים יָפִים.",
+  "טוֹב, אֲנִי קוֹנֶה אֶת הַחוּלְצָה וְאֶת הַמִּכְנָסַיִים.": "טוֹב, אֲנִי קוֹנֶה /et/ הַחוּלְצָה וְאֶת הַמִּחְנָסַיִים.",
+  "שָׁלוֹם, אֵיךְ אַתְּ מַרְגִּישָׁה?": "שָׁלוֹם, אֵיחְ אַתְּ מַרְגִּישָׁה?",
+  "אַתְּ חוֹלָה. אַתְּ צְרִיכָה לִהְיוֹת בַּמִּיטָּה הַיּוֹם וּמָחָר.": "אַתְּ חוֹלָה. אַתְּ צְרִיחָה לִהְיוֹת בַּמִּיטָּה הַיּוֹם וּמָחָר.",
+  "וְאֵיךְ כּוֹתְבִים \"סֵפֶר\"?": "וְאֵיחְ כּוֹתְבִים \"סֵפֶר\"?",
+  "סָמֶךְ, פֵּא, רֵישׁ.": "סָמֶחְ, פֵּא, רֵישׁ.",
+  "מָה אַתָּה רוֹצֶה לַעֲשׂוֹת בַּחוֹפֶשׁ?": "מָה אַתָּה רוֹצֶה לַעֲסוֹת בַּחוֹפֶשׁ?",
+  "כֵּיף! אֲנִי לֹא אוֹהֶבֶת אֶת הַיָּם. אֲנִי אוֹהֶבֶת סְרָטִים וּמוּזִיקָה.": "כֵּיף! אֲנִי לֹא אוֹהֶבֶת /et/ הַיָּם. אֲנִי אוֹהֶבֶת סְרָטִים וּמוּזִיקָה.",
+  "כֵּן, בְּשִׂמְחָה!": "כֵּן, בְּסִמְחָה!",
+  "חֵית": "/χet/",
+  "צַ": "צַ.",
+  "צֶ": "/tse/",
+  "רַק": "רַק.",
+  "פֶ": "פֶ.",
+  "בֶ": "/ve/",
+  "הָיָה": "הָיָה.",
+  "הָיְתָה": "הָיְתָה.",
+  "רוֹאָה": "רוֹאָה",
+  "אוֹמֵר": "אוֹמֵר",
+  "מְאוֹד": "מְאוֹד",
+  "שׁוֹתָה": "שׁוֹתָה",
+  "רְעֵבָה": "/ʁeeˈva/",
+  "זוֹל": "זוֹל.",
+  "חוּלְצָה": "/χulˈtsa/",
+  "חוּפְשָׁה": "/χufˈʃa/",
+  "רוֹפֵא": "רוֹפֵא",
+  "אֲנִי רוֹצֶה לִנְסוֹעַ לְחוּ\"ל.": "אֲנִי רוֹצֶה לִנְסוֹעַ לְחוּל.",
+  "רוֹצִים לִפְתּוֹחַ אֶת הַקַּו בִּשְׁנַת אַלְפַּיִם עֶשְׂרִים וּשְׁמוֹנֶה.": "רוֹצִים לִפְתּוֹחַ /et/ הַקַּו בִּשְׁנַת אַלְפַּיִם עֶסְרִים וּשְׁמוֹנֶה.",
+  "יֵשׁ שָׁם עֶשְׂרִים סֶנְטִימֶטֶר שֶׁלֶג.": "יֵשׁ שָׁם עֶסְרִים סֶנְטִימֶטֶר שֶׁלֶג.",
+  "בְּיִשְׂרָאֵל יָרַד הַרְבֵּה גֶּשֶׁם.": "בְּיִסְרָאֵל יָרַד הַרְבֵּה גֶּשֶׁם.",
+  "מִתְנַדֵּב מָצָא אֶת הַמַּטְבֵּעַ.": "מִתְנַדֵּב מָצָא /et/ הַמַּטְבֵּעַ.",
+  "הִיא בַּת עֶשְׂרִים.": "הִיא בַּת עֶסְרִים.",
+  "עַכְשָׁיו הִיא אַלּוּפַת הָעוֹלָם.": "עַחְשָׁיו הִיא אַלּוּפַת הָעוֹלָם.",
+  "הִיא זָכְתָה בְּזָהָב בִּבְרִיטַנְיָה.": "הִיא זָחְתָה בְּזָהָב בִּבְרִיטַנְיָה.",
+  "הִיא בַּת שְׁלוֹשׁ עֶשְׂרֵה.": "הִיא בַּת שְׁלוֹשׁ עֶסְרֵה."
+ }
+}
